@@ -1,0 +1,8 @@
+{
+  "id": "DEMO-CVE-0001",
+  "summary": "Path traversal in demo FileServer.readFile",
+  "details": "The demo FileServer accepts a user-controlled relative path and resolves it against a public base directory without normalizing the resulting path or verifying that the final path remains inside the base directory. A caller can provide ../secret.txt to read a file outside the allowed directory.",
+  "database_specific": {
+    "cwe_ids": ["CWE-22"]
+  }
+}

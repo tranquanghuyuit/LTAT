@@ -1,0 +1,9 @@
+variant,method,runs,success,success_rate,avg_llm_calls,avg_runtime
+Full,FaultLine Original,1,1,100.0%,104.0,1390.4s
+Full,FaultLine Update,1,1,100.0%,25.0,629.6s
+No Flow,FaultLine Original,1,0,0.0%,0.0,0.0s
+No Flow,FaultLine Update,1,0,0.0%,0.0,0.0s
+No Branch,FaultLine Original,1,0,0.0%,1.0,7.6s
+No Branch,FaultLine Update,1,0,0.0%,7.0,292.2s
+No Flow + No Branch,FaultLine Original,1,0,0.0%,8.0,321.5s
+No Flow + No Branch,FaultLine Update,1,1,100.0%,19.0,769.0s

@@ -1,0 +1,9 @@
+log_dir,date,dataset,project,model,no_flow,no_branch,flow_reasoning,branch_reasoning,test_gen,validation,llm_calls,input_tokens,output_tokens,cached_tokens,reported_cost,validation_runs,elapsed_tool_time
+demo-path-traversal_20260528_214632,2026-05-28 21:46:32.502994,demo-java,demo-path-traversal,demo-replay,False,False,success,success,success,incorrect,0,0,0,0,0,6,4.844
+demo-path-traversal_20260528_214733,2026-05-28 21:47:33.433034,demo-java,demo-path-traversal,demo-replay,False,False,success,success,success,success,0,0,0,0,0,1,85.248
+demo-path-traversal_20260528_225721,2026-05-28 22:57:21.580082,demo-java,demo-path-traversal,demo-replay,False,False,success,success,success,incorrect,0,0,0,0,0,6,51.465
+demo-path-traversal_20260528_231006,2026-05-28 23:10:06.643349,demo-java,demo-path-traversal,demo-replay,False,False,success,success,success,,0,0,0,0,0,0,36.227
+demo-path-traversal_20260528_231133,2026-05-28 23:11:33.181130,demo-java,demo-path-traversal,demo-replay,False,False,success,success,success,incorrect,0,0,0,0,0,5,122.611
+demo-path-traversal_20260528_232000,2026-05-28 23:20:00.737010,demo-java,demo-path-traversal,demo-replay,False,False,success,success,success,success,0,0,0,0,0,1,51.367
+demo-path-traversal_20260529_151209,2026-05-29 15:12:09.212661,demo-java,demo-path-traversal,freemodel-openai,False,False,success,success,success,success,0,0,0,0,0,1,57.887
+zeroturnaround__zt-zip_CVE-2018-1002201_1.12_20260529_152658,2026-05-29 15:26:58.169205,cwe-bench-java,zeroturnaround__zt-zip_CVE-2018-1002201_1.12,freemodel-openai,False,False,success,success,success,incorrect,109,469573,58311,0,0.0,3,1720.213

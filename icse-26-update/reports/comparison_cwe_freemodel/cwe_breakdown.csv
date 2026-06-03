@@ -1,0 +1,4 @@
+cwe,method,runs,success,success_rate
+CWE-22,FaultLine Original,4,1,25.0%
+CWE-22,FaultLine Update,5,2,40.0%
+CWE-79,FaultLine Update,2,0,0.0%

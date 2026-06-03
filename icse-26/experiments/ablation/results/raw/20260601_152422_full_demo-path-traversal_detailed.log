@@ -1,0 +1,39 @@
+$ C:\Users\HuyTran\AppData\Local\Programs\Python\Python311\python.exe main.py --dataset demo-java --project demo-path-traversal --model demo-replay --budget 2.0 --timeout 900 --verbose
+
+C:\Users\HuyTran\AppData\Local\Programs\Python\Python311\Lib\site-packages\pydantic\_internal\_config.py:386: UserWarning: Valid config keys have changed in V2:
+* 'fields' has been removed
+  warnings.warn(message, UserWarning)
+[96m Working in directory: D:\UIT\Lap_Trinh_An_Toan\Đồ Án\icse-26\data\demo-java\workdir\project-sources\demo-path-traversal[00m
+[96m Running command: docker rmi -f demo-path-traversal_vuln[00m
+[96m No prior project image removed; continuing.[00m
+[96m Running command: git stash[00m
+[96m Running command: git ls-files --others --exclude-standard[00m
+[96m Reset working directory to clean state.[00m
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+Traceback (most recent call last):
+  File "C:\Users\HuyTran\AppData\Local\Programs\Python\Python311\Lib\site-packages\litellm\utils.py", line 3938, in get_max_tokens
+    model, custom_llm_provider, _, _ = get_llm_provider(model=model)
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HuyTran\AppData\Local\Programs\Python\Python311\Lib\site-packages\litellm\litellm_core_utils\get_llm_provider_logic.py", line 356, in get_llm_provider
+    raise e
+  File "C:\Users\HuyTran\AppData\Local\Programs\Python\Python311\Lib\site-packages\litellm\litellm_core_utils\get_llm_provider_logic.py", line 333, in get_llm_provider
+    raise litellm.exceptions.BadRequestError(  # type: ignore
+litellm.exceptions.BadRequestError: litellm.BadRequestError: LLM Provider NOT provided. Pass in the LLM provider you are trying to call. You passed model=demo-replay
+ Pass model as E.g. For 'Huggingface' inference endpoints pass in `completion(model='huggingface/starcoder',..)` Learn more: https://docs.litellm.ai/docs/providers
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\UIT\Lap_Trinh_An_Toan\Đồ Án\icse-26\main.py", line 236, in <module>
+    engine.run()
+  File "D:\UIT\Lap_Trinh_An_Toan\Đồ Án\icse-26\vuln_agent\core\engine.py", line 80, in run
+    conversation = Conversation(self.model, self.logger, temperature=0.3, budget=self.budget, timeout=self.timeout)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\UIT\Lap_Trinh_An_Toan\Đồ Án\icse-26\vuln_agent\conversation.py", line 9, in __init__
+    self.max_tokens = get_max_tokens(str(self.model))
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HuyTran\AppData\Local\Programs\Python\Python311\Lib\site-packages\litellm\utils.py", line 3951, in get_max_tokens
+    raise Exception(
+Exception: Model demo-replay isn't mapped yet. Add it here - https://github.com/BerriAI/litellm/blob/main/model_prices_and_context_window.json

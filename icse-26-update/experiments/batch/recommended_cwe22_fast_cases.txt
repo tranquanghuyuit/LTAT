@@ -1,0 +1,17 @@
+# Recommended CWE-Bench-Java cases for Windows demo/batch runs.
+# These are real benchmark cases, ordered to avoid very large projects first.
+zeroturnaround__zt-zip_CVE-2018-1002201_1.12
+whitesource__curekit_CVE-2022-23082_1.1.3
+apache__sling-org-apache-sling-servlets-resolver_CVE-2024-23673_2.10.0
+codehaus-plexus__plexus-utils_CVE-2022-4244_3.0.23
+srikanth-lingala__zip4j_CVE-2018-1002202_1.3.2
+codehaus-plexus__plexus-archiver_CVE-2018-1002200_3.5
+codehaus-plexus__plexus-archiver_CVE-2023-37460_4.7.1
+diffplug__goomph_CVE-2022-26049_3.37.1
+perwendel__spark_CVE-2016-9177_2.5.1
+perwendel__spark_CVE-2018-9159_2.7.1
+apache__shiro_CVE-2023-34478_1.11.0
+apache__shiro_CVE-2023-46749_1.12.0
+square__retrofit_CVE-2018-1000850_2.4.0
+payara__Payara_CVE-2022-37422_5.2022.2
+apache__uima-uimaj_CVE-2022-32287_3.3.0

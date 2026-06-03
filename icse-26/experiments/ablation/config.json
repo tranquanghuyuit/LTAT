@@ -1,0 +1,13 @@
+{
+  "model": "demo-replay",
+  "budget": 2,
+  "timeout": 900,
+  "verbose": true,
+  "use_patch": false,
+  "cases": [
+    {
+      "dataset": "demo-java",
+      "project": "demo-path-traversal"
+    }
+  ]
+}

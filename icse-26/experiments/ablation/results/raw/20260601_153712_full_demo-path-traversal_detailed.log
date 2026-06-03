@@ -1,0 +1,23 @@
+$ C:\Users\HuyTran\AppData\Local\Programs\Python\Python311\python.exe main.py --dataset demo-java --project demo-path-traversal --model demo-replay --budget 2.0 --timeout 900 --verbose
+
+C:\Users\HuyTran\AppData\Local\Programs\Python\Python311\Lib\site-packages\pydantic\_internal\_config.py:386: UserWarning: Valid config keys have changed in V2:
+* 'fields' has been removed
+  warnings.warn(message, UserWarning)
+[96m Working in directory: D:\UIT\Lap_Trinh_An_Toan\Đồ Án\icse-26\data\demo-java\workdir\project-sources\demo-path-traversal[00m
+[96m Running command: docker rmi -f demo-path-traversal_vuln[00m
+[96m Running command: git stash[00m
+[96m Running command: git ls-files --others --exclude-standard[00m
+[96m Reset working directory to clean state.[00m
+[96m Running flow reasoning module...[00m
+Traceback (most recent call last):
+  File "D:\UIT\Lap_Trinh_An_Toan\Đồ Án\icse-26\main.py", line 236, in <module>
+    engine.run()
+  File "D:\UIT\Lap_Trinh_An_Toan\Đồ Án\icse-26\vuln_agent\core\engine.py", line 93, in run
+    flow = flow_reasoning.run()
+           ^^^^^^^^^^^^^^^^^^^^
+  File "D:\UIT\Lap_Trinh_An_Toan\Đồ Án\icse-26\vuln_agent\modules\flow_reasoning.py", line 78, in run
+    cwe_ids, issue_desc, issue_summary = self.get_issue_details()
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\UIT\Lap_Trinh_An_Toan\Đồ Án\icse-26\vuln_agent\modules\flow_reasoning.py", line 58, in get_issue_details
+    raise ValueError(f"Unsupported dataset {self.dataset}. Supported datasets are: ['cwe-bench-java', 'primevul']")
+ValueError: Unsupported dataset demo-java. Supported datasets are: ['cwe-bench-java', 'primevul']

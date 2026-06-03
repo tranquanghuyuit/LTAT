@@ -1,0 +1,3 @@
+dataset,total,correct,success_rate,incorrect,evaluate_failed,recreate_failed,infra_failed,timeout,other_failed
+cwe-bench-java,70,2,2.9,28,2,1,37,0,0
+primevul,30,0,0.0,4,0,1,15,10,0

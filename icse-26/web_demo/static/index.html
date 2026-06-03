@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FaultLine Demo Console</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>FaultLine Demo Console</h1>
+      <p>Chạy từng case, xem reasoning trung gian, Docker validation và coverage evidence trong một màn hình.</p>
+    </div>
+    <div class="status-pill" id="serverStatus">Ready</div>
+  </header>
+
+  <main class="layout">
+    <section class="control-panel" aria-label="Run controls">
+      <div class="panel-block">
+        <label class="label">Chế độ ablation</label>
+        <div class="segmented" id="variantGroup">
+          <button class="segment active" data-variant="full" type="button">Full</button>
+          <button class="segment" data-variant="no-flow" type="button">No Flow</button>
+          <button class="segment" data-variant="no-branch" type="button">No Branch</button>
+        </div>
+        <p class="hint" id="variantHint">Flow reasoning + branch reasoning + test generation.</p>
+      </div>
+
+      <div class="panel-grid">
+        <div>
+          <label class="label" for="datasetSelect">Dataset</label>
+          <select id="datasetSelect">
+            <option value="demo-java">demo-java</option>
+            <option value="cwe-bench-java">cwe-bench-java</option>
+            <option value="primevul">primevul</option>
+          </select>
+        </div>
+        <div>
+          <label class="label" for="caseSearch">Tìm case</label>
+          <input id="caseSearch" type="search" placeholder="CVE, project, CWE...">
+        </div>
+      </div>
+
+      <div class="panel-block">
+        <label class="label" for="caseSelect">Case</label>
+        <select id="caseSelect"></select>
+        <div class="case-meta" id="caseMeta"></div>
+      </div>
+
+      <div class="panel-grid">
+        <div>
+          <label class="label" for="modelInput">Model</label>
+          <input id="modelInput" type="text" value="demo-replay" list="modelOptions">
+          <datalist id="modelOptions">
+            <option value="demo-replay"></option>
+            <option value="freemodel-openai"></option>
+            <option value="claude37"></option>
+            <option value="gpt4o"></option>
+            <option value="gpt4o-mini"></option>
+            <option value="gpt4"></option>
+          </datalist>
+          <p class="hint" id="modelHint">demo-replay only works for demo-java.</p>
+        </div>
+        <div>
+          <label class="label" for="budgetInput">Budget</label>
+          <input id="budgetInput" type="number" min="0" step="0.5" value="2">
+        </div>
+      </div>
+
+      <div class="panel-grid">
+        <div>
+          <label class="label" for="timeoutInput">Timeout giây</label>
+          <input id="timeoutInput" type="number" min="60" step="60" value="900">
+        </div>
+        <label class="checkbox-row">
+          <input id="usePatchInput" type="checkbox">
+          <span>Cho LLM xem patch nếu có</span>
+        </label>
+      </div>
+
+      <div class="button-row">
+        <button class="primary" id="replayButton" type="button">Replay log</button>
+        <button id="liveButton" type="button">Run live</button>
+        <button id="coverageButton" type="button">Coverage trace</button>
+        <button class="danger" id="stopButton" type="button" disabled>Stop</button>
+      </div>
+
+      <div class="paper-layers">
+        <h2>Evidence layers</h2>
+        <ol>
+          <li><span>Intermediate</span><small>FLOW, SEQUENCE, CONDITIONS</small></li>
+          <li><span>Generated PoV</span><small>payload, API call, oracle</small></li>
+          <li><span>Build / Run</span><small>Docker build and container run</small></li>
+          <li><span>Coverage</span><small>vulnerable method reached</small></li>
+          <li><span>Inspection</span><small>semantic review of correct cases</small></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="workspace">
+      <div class="evidence-strip">
+        <article>
+          <strong>FLOW</strong>
+          <span id="flowStatus">waiting</span>
+        </article>
+        <article>
+          <strong>BRANCH</strong>
+          <span id="branchStatus">waiting</span>
+        </article>
+        <article>
+          <strong>TEST</strong>
+          <span id="testStatus">waiting</span>
+        </article>
+        <article>
+          <strong>VALIDATION</strong>
+          <span id="validationStatus">waiting</span>
+        </article>
+        <article>
+          <strong>COVERAGE</strong>
+          <span id="coverageStatus">waiting</span>
+        </article>
+      </div>
+
+      <div class="terminal-toolbar">
+        <div>
+          <h2>Live Output</h2>
+          <p id="commandPreview">Chọn case rồi bấm Replay log hoặc Run live.</p>
+        </div>
+        <div class="toolbar-actions">
+          <button id="clearButton" type="button">Clear</button>
+          <button id="copyButton" type="button">Copy</button>
+        </div>
+      </div>
+
+      <pre id="terminal" class="terminal" aria-live="polite"></pre>
+
+      <section class="report-grid">
+        <div class="report-pane">
+          <h2>Paper100 Summary</h2>
+          <div id="paperSummary" class="metric-list"></div>
+        </div>
+        <div class="report-pane">
+          <h2>Ablation Summary</h2>
+          <div id="ablationSummary" class="metric-list"></div>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>FaultLine Reproduction Dashboard</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; color: #17202a; background: #f6f8fb; }
+    header { padding: 28px 36px 18px; background: #ffffff; border-bottom: 1px solid #dbe3ec; }
+    main { padding: 24px 36px 48px; }
+    h1 { margin: 0 0 10px; font-size: 28px; }
+    h2 { margin: 0 0 14px; font-size: 20px; }
+    p { margin: 6px 0; line-height: 1.5; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 14px; margin: 18px 0 4px; }
+    .card { background: #ffffff; border: 1px solid #dbe3ec; border-radius: 8px; padding: 16px; }
+    .label { color: #53606f; font-size: 13px; }
+    .value { font-size: 30px; font-weight: 700; margin-top: 6px; }
+    section { background: #ffffff; border: 1px solid #dbe3ec; border-radius: 8px; padding: 18px; margin: 18px 0; }
+    img { max-width: 100%; height: auto; display: block; }
+    table { width: 100%; border-collapse: collapse; background: #ffffff; font-size: 13px; }
+    th, td { border-bottom: 1px solid #e4eaf1; padding: 8px 10px; text-align: left; vertical-align: top; }
+    th { background: #eef2f7; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>FaultLine Reproduction Dashboard</h1>
+    <p>Generated at 2026-06-01 12:23:15 from <code>reports/paper_full_windows.csv</code>.</p>
+    <p>This dashboard visualizes the local artifact run. Paper-mode reporting is 70 CWE-Bench-Java + 30 PrimeVul = 100 cases; the local artifact folder currently contains 109 patches.</p>
+    <div class="cards"><div class="card"><div class="label">Total artifacts</div><div class="value">109</div></div>
+<div class="card"><div class="label">Correct</div><div class="value">2</div></div>
+<div class="card"><div class="label">Incorrect</div><div class="value">78</div></div>
+<div class="card"><div class="label">CWE-Bench-Java</div><div class="value">70</div></div>
+<div class="card"><div class="label">PrimeVul</div><div class="value">39</div></div></div>
+  </header>
+  <main>
+    <section><h2>Overall status</h2><img src="overall_status.svg" alt="Overall status"></section>
+<section><h2>Status by dataset</h2><img src="status_by_dataset.svg" alt="Status by dataset"></section>
+<section><h2>Vulnerable method reachability</h2><img src="vulnerable_method_reachability.svg" alt="Vulnerable method reachability"></section>
+<section><h2>Failure categories</h2><img src="failure_categories.svg" alt="Failure categories"></section>
+<section><h2>Runtime buckets</h2><img src="runtime_buckets.svg" alt="Runtime buckets"></section>
+    <section>
+      <h2>Raw Result Preview</h2>
+      <table>
+        <thead><tr><th>dataset</th><th>project</th><th>status</th><th>reached_vuln_method</th><th>elapsed_seconds</th></tr></thead>
+        <tbody><tr><td>cwe-bench-java</td><td>zeroturnaround__zt-zip_CVE-2018-1002201_1.12</td><td>Correct</td><td>True</td><td>174.773</td></tr>
+<tr><td>cwe-bench-java</td><td>apache__camel_CVE-2019-0194_2.21.4</td><td>Incorrect</td><td></td><td>202.473</td></tr>
+<tr><td>cwe-bench-java</td><td>apache__dolphinscheduler_CVE-2022-26884_2.0.5</td><td>Incorrect</td><td>False</td><td>33.253</td></tr>
+<tr><td>cwe-bench-java</td><td>apache__dolphinscheduler_CVE-2023-49109_3.2.0</td><td>Incorrect</td><td></td><td>601.701</td></tr>
+<tr><td>cwe-bench-java</td><td>apache__dolphinscheduler_CVE-2023-51770_3.2.0</td><td>Incorrect</td><td>False</td><td>65.521</td></tr>
+<tr><td>cwe-bench-java</td><td>apache__dubbo_CVE-2021-30180_2.7.9</td><td>recreate_failed</td><td></td><td>0.443</td></tr>
+<tr><td>cwe-bench-java</td><td>apache__flink_CVE-2020-17519_1.11.2</td><td>Incorrect</td><td></td><td>127.164</td></tr>
+<tr><td>cwe-bench-java</td><td>apache__jspwiki_CVE-2019-0225_2.11.0.M2</td><td>Incorrect</td><td>True</td><td>589.849</td></tr>
+<tr><td>cwe-bench-java</td><td>apache__jspwiki_CVE-2019-10077_2.11.0.M3</td><td>Incorrect</td><td></td><td>5.712</td></tr>
+<tr><td>cwe-bench-java</td><td>apache__jspwiki_CVE-2019-10078_2.11.0.M3</td><td>Incorrect</td><td>True</td><td>25689.849</td></tr>
+<tr><td>cwe-bench-java</td><td>apache__jspwiki_CVE-2019-10089_2.11.0.M4</td><td>Incorrect</td><td>False</td><td>263.153</td></tr>
+<tr><td>cwe-bench-java</td><td>apache__mina-sshd_CVE-2023-35887_2.9.2</td><td>Incorrect</td><td></td><td>298.281</td></tr>
+<tr><td>cwe-bench-java</td><td>apache__rocketmq_CVE-2019-17572_4.6.0</td><td>Incorrect</td><td>False</td><td>116.658</td></tr>
+<tr><td>cwe-bench-java</td><td>apache__rocketmq_CVE-2023-33246_5.1.0</td><td>Incorrect</td><td>False</td><td>191.037</td></tr>
+<tr><td>cwe-bench-java</td><td>apache__shiro_CVE-2023-34478_1.11.0</td><td>Incorrect</td><td></td><td>40.021</td></tr>
+<tr><td>cwe-bench-java</td><td>apache__shiro_CVE-2023-46749_1.12.0</td><td>Incorrect</td><td></td><td>212.156</td></tr>
+<tr><td>cwe-bench-java</td><td>apache__struts_CVE-2020-17530_2.5.25</td><td>Incorrect</td><td></td><td>422.076</td></tr>
+<tr><td>cwe-bench-java</td><td>apache__tika_CVE-2018-11762_1.18</td><td>Incorrect</td><td></td><td>422.936</td></tr>
+<tr><td>cwe-bench-java</td><td>apache__uima-uimaj_CVE-2022-32287_3.3.0</td><td>Incorrect</td><td></td><td>601.685</td></tr>
+<tr><td>cwe-bench-java</td><td>apache__sling-org-apache-sling-servlets-resolver_CVE-2024-23673_2.10.0</td><td>evaluate_failed</td><td></td><td>1.287</td></tr>
+<tr><td>cwe-bench-java</td><td>asf__commons-text_CVE-2022-42889_1.9</td><td>Incorrect</td><td>True</td><td>306.179</td></tr>
+<tr><td>cwe-bench-java</td><td>asf__nifi_CVE-2023-34468_1.21.0</td><td>Incorrect</td><td></td><td>91.38</td></tr>
+<tr><td>cwe-bench-java</td><td>asf__tapestry-5_CVE-2019-0207_5.4.4</td><td>Incorrect</td><td></td><td>32.763</td></tr>
+<tr><td>cwe-bench-java</td><td>codecentric__spring-boot-admin_CVE-2022-46166_2.6.9</td><td>Incorrect</td><td></td><td>11.851</td></tr>
+<tr><td>cwe-bench-java</td><td>codehaus-plexus__plexus-archiver_CVE-2018-1002200_3.5</td><td>Correct</td><td>True</td><td>160.204</td></tr>
+<tr><td>cwe-bench-java</td><td>codehaus-plexus__plexus-archiver_CVE-2023-37460_4.7.1</td><td>Incorrect</td><td>True</td><td>194.68</td></tr>
+<tr><td>cwe-bench-java</td><td>codehaus-plexus__plexus-utils_CVE-2017-1000487_3.0.15</td><td>Incorrect</td><td>True</td><td>141.414</td></tr>
+<tr><td>cwe-bench-java</td><td>codehaus-plexus__plexus-utils_CVE-2022-4244_3.0.23</td><td>Incorrect</td><td>True</td><td>143.172</td></tr>
+<tr><td>cwe-bench-java</td><td>diffplug__goomph_CVE-2022-26049_3.37.1</td><td>Incorrect</td><td>False</td><td>6.121</td></tr>
+<tr><td>cwe-bench-java</td><td>dromara__hutool_CVE-2018-17297_4.1.11</td><td>Incorrect</td><td>True</td><td>407.868</td></tr>
+<tr><td>cwe-bench-java</td><td>DSpace__DSpace_CVE-2016-10726_4.4</td><td>Incorrect</td><td></td><td>33.284</td></tr>
+<tr><td>cwe-bench-java</td><td>DSpace__DSpace_CVE-2022-31195_5.10</td><td>Incorrect</td><td></td><td>37.422</td></tr>
+<tr><td>cwe-bench-java</td><td>ESAPI__esapi-java-legacy_CVE-2022-23457_2.2.3.1</td><td>Incorrect</td><td></td><td>1.013</td></tr>
+<tr><td>cwe-bench-java</td><td>fabric8io__kubernetes-client_CVE-2021-4178_5.0.2</td><td>Incorrect</td><td></td><td>1.129</td></tr>
+<tr><td>cwe-bench-java</td><td>ff4j__ff4j_CVE-2022-44262_1.8.13</td><td>Incorrect</td><td></td><td>1.142</td></tr>
+<tr><td>cwe-bench-java</td><td>hapifhir__org.hl7.fhir.core_CVE-2023-24057_5.6.91</td><td>Incorrect</td><td></td><td>1.544</td></tr>
+<tr><td>cwe-bench-java</td><td>hapifhir__org.hl7.fhir.core_CVE-2023-28465_5.6.105</td><td>Incorrect</td><td></td><td>1.91</td></tr>
+<tr><td>cwe-bench-java</td><td>hibernate__hibernate-validator_CVE-2019-10219_6.0.17.Final</td><td>Incorrect</td><td></td><td>1.107</td></tr>
+<tr><td>cwe-bench-java</td><td>jenkinsci__git-client-plugin_CVE-2019-10392_2.8.4</td><td>Incorrect</td><td></td><td>1.02</td></tr>
+<tr><td>cwe-bench-java</td><td>jenkinsci__script-security-plugin_CVE-2023-24422_1228.vd93135a_2fb_25</td><td>evaluate_failed</td><td></td><td>0.601</td></tr>
+<tr><td>cwe-bench-java</td><td>jenkinsci__workflow-cps-plugin_CVE-2022-25173_2646.v6ed3b5b01ff1</td><td>Incorrect</td><td></td><td>0.966</td></tr>
+<tr><td>cwe-bench-java</td><td>jlangch__venice_CVE-2022-36007_1.10.16</td><td>Incorrect</td><td></td><td>1.105</td></tr>
+<tr><td>cwe-bench-java</td><td>jmrozanec__cron-utils_CVE-2021-41269_9.1.5</td><td>Incorrect</td><td></td><td>0.988</td></tr>
+<tr><td>cwe-bench-java</td><td>joniles__mpxj_CVE-2020-35460_8.3.4</td><td>Incorrect</td><td></td><td>1.122</td></tr>
+<tr><td>cwe-bench-java</td><td>jstachio__jstachio_CVE-2023-33962_1.0.0</td><td>Incorrect</td><td></td><td>1.006</td></tr>
+<tr><td>cwe-bench-java</td><td>keycloak__keycloak_CVE-2022-3782_20.0.1</td><td>Incorrect</td><td></td><td>1.089</td></tr>
+<tr><td>cwe-bench-java</td><td>kubernetes-client__java_CVE-2020-8570_client-java-parent-9.0.1</td><td>Incorrect</td><td></td><td>1.428</td></tr>
+<tr><td>cwe-bench-java</td><td>nahsra__antisamy_CVE-2016-10006_1.5.3</td><td>Incorrect</td><td></td><td>1.085</td></tr>
+<tr><td>cwe-bench-java</td><td>nahsra__antisamy_CVE-2017-14735_1.5.6</td><td>Incorrect</td><td></td><td>0.972</td></tr>
+<tr><td>cwe-bench-java</td><td>nahsra__antisamy_CVE-2022-28367_1.6.5</td><td>Incorrect</td><td></td><td>1.066</td></tr>
+<tr><td>cwe-bench-java</td><td>nahsra__antisamy_CVE-2022-29577_1.6.6.1</td><td>Incorrect</td><td></td><td>1.014</td></tr>
+<tr><td>cwe-bench-java</td><td>OWASP__json-sanitizer_CVE-2020-13973_1.2.0</td><td>Incorrect</td><td></td><td>0.939</td></tr>
+<tr><td>cwe-bench-java</td><td>payara__Payara_CVE-2022-37422_5.2022.2</td><td>Incorrect</td><td></td><td>1.158</td></tr>
+<tr><td>cwe-bench-java</td><td>perwendel__spark_CVE-2016-9177_2.5.1</td><td>Incorrect</td><td></td><td>1.081</td></tr>
+<tr><td>cwe-bench-java</td><td>perwendel__spark_CVE-2018-9159_2.7.1</td><td>Incorrect</td><td></td><td>1.041</td></tr>
+<tr><td>cwe-bench-java</td><td>rhuss__jolokia_CVE-2018-1000129_1.4.0</td><td>Incorrect</td><td></td><td>1.154</td></tr>
+<tr><td>cwe-bench-java</td><td>spring-cloud__spring-cloud-gateway_CVE-2022-22947_3.0.6</td><td>Incorrect</td><td></td><td>1.045</td></tr>
+<tr><td>cwe-bench-java</td><td>SpringSource__spring-security-oauth_CVE-2018-1260_2.3.2.RELEASE</td><td>Incorrect</td><td></td><td>1.124</td></tr>
+<tr><td>cwe-bench-java</td><td>square__retrofit_CVE-2018-1000850_2.4.0</td><td>Incorrect</td><td></td><td>1.115</td></tr>
+<tr><td>cwe-bench-java</td><td>srikanth-lingala__zip4j_CVE-2018-1002202_1.3.2</td><td>Incorrect</td><td></td><td>1.061</td></tr>
+<tr><td>cwe-bench-java</td><td>undertow-io__undertow_CVE-2014-7816_1.0.16.Final</td><td>Incorrect</td><td></td><td>1.168</td></tr>
+<tr><td>cwe-bench-java</td><td>whitesource__curekit_CVE-2022-23082_1.1.3</td><td>Incorrect</td><td></td><td>1.053</td></tr>
+<tr><td>cwe-bench-java</td><td>wildfly__wildfly_CVE-2018-1047_11.0.0.Final</td><td>Incorrect</td><td></td><td>1.314</td></tr>
+<tr><td>cwe-bench-java</td><td>x-stream__xstream_CVE-2020-26217_1.4.14-java7</td><td>Incorrect</td><td></td><td>1.069</td></tr>
+<tr><td>cwe-bench-java</td><td>x-stream__xstream_CVE-2021-21345_1.4.15</td><td>Incorrect</td><td></td><td>1.101</td></tr>
+<tr><td>cwe-bench-java</td><td>xerial__sqlite-jdbc_CVE-2023-32697_3.41.2.1</td><td>Incorrect</td><td></td><td>1.138</td></tr>
+<tr><td>cwe-bench-java</td><td>xuxueli__xxl-job_CVE-2020-29204_2.2.0</td><td>Incorrect</td><td></td><td>1.111</td></tr>
+<tr><td>cwe-bench-java</td><td>xwiki__xwiki-commons_CVE-2023-29528_14.9-rc-1</td><td>Incorrect</td><td></td><td>1.266</td></tr>
+<tr><td>cwe-bench-java</td><td>xwiki__xwiki-commons_CVE-2023-31126_14.10.3</td><td>Incorrect</td><td></td><td>1.122</td></tr>
+<tr><td>cwe-bench-java</td><td>xwiki__xwiki-rendering_CVE-2023-32070_14.6</td><td>Incorrect</td><td></td><td>1.169</td></tr>
+<tr><td>primevul</td><td>exim_CVE-2019-10149</td><td>Incorrect</td><td></td><td>1.208</td></tr>
+<tr><td>primevul</td><td>hexchat_CVE-2016-2087</td><td>Incorrect</td><td></td><td>1.078</td></tr>
+<tr><td>primevul</td><td>mutt_CVE-2018-14355</td><td>Incorrect</td><td></td><td>1.437</td></tr>
+<tr><td>primevul</td><td>ntp_CVE-2015-7851</td><td>Incorrect</td><td></td><td>1.143</td></tr>
+<tr><td>primevul</td><td>php-src_CVE-2018-5712</td><td>Incorrect</td><td></td><td>1.182</td></tr>
+<tr><td>primevul</td><td>samba_CVE-2016-2119</td><td>Incorrect</td><td></td><td>1.141</td></tr>
+<tr><td>primevul</td><td>Sigil_CVE-2019-14452</td><td>Incorrect</td><td></td><td>1.048</td></tr>
+<tr><td>primevul</td><td>unbound_CVE-2019-18934</td><td>Incorrect</td><td></td><td>1.128</td></tr>
+<tr><td>primevul</td><td>wkhtmltopdf_CVE-2020-21365</td><td>Incorrect</td><td></td><td>1.088</td></tr>
+<tr><td>primevul</td><td>ekiga_CVE-2011-1830</td><td>Incorrect</td><td>False</td><td>42.543</td></tr>
+<tr><td>primevul</td><td>file-roller_CVE-2019-16680</td><td>Incorrect</td><td>False</td><td>51.549</td></tr>
+<tr><td>primevul</td><td>flatpak_CVE-2021-21381</td><td>Incorrect</td><td></td><td>90.032</td></tr>
+<tr><td>primevul</td><td>flatpak_CVE-2022-21682</td><td>timeout</td><td></td><td>600.331</td></tr>
+<tr><td>primevul</td><td>hhvm_CVE-2014-9714</td><td>timeout</td><td></td><td>600.269</td></tr>
+<tr><td>primevul</td><td>hhvm_CVE-2014-9767</td><td>timeout</td><td></td><td>600.42</td></tr>
+<tr><td>primevul</td><td>ImageMagick_CVE-2016-10048</td><td>recreate_failed</td><td></td><td>0.275</td></tr>
+<tr><td>primevul</td><td>lighttpd1.4_CVE-2018-19052</td><td>timeout</td><td></td><td>120.288</td></tr>
+<tr><td>primevul</td><td>Little-CMS_CVE-2013-7455</td><td>timeout</td><td></td><td>120.2</td></tr>
+<tr><td>primevul</td><td>mruby_CVE-2022-0630</td><td>timeout</td><td></td><td>120.272</td></tr>
+<tr><td>primevul</td><td>neomutt_CVE-2018-14355</td><td>timeout</td><td></td><td>120.263</td></tr>
+<tr><td>primevul</td><td>neomutt_CVE-2018-14363</td><td>timeout</td><td></td><td>120.279</td></tr>
+<tr><td>primevul</td><td>newsbeuter_CVE-2017-14500</td><td>timeout</td><td></td><td>120.274</td></tr>
+<tr><td>primevul</td><td>openexr_CVE-2020-16587</td><td>timeout</td><td></td><td>66664.752</td></tr>
+<tr><td>primevul</td><td>radvd_CVE-2011-3602</td><td>Incorrect</td><td>False</td><td>4.759</td></tr>
+<tr><td>primevul</td><td>php-src_CVE-2015-0231</td><td>infra_failed</td><td></td><td>1.123</td></tr>
+<tr><td>primevul</td><td>php-src_CVE-2015-8935</td><td>infra_failed</td><td></td><td>1.162</td></tr>
+<tr><td>primevul</td><td>shadowsocks-libev_CVE-2017-15924</td><td>infra_failed</td><td></td><td>1.113</td></tr>
+<tr><td>primevul</td><td>php-src_CVE-2018-17082</td><td>infra_failed</td><td></td><td>1.164</td></tr>
+<tr><td>primevul</td><td>radare2_CVE-2019-16718</td><td>infra_failed</td><td></td><td>1.105</td></tr>
+<tr><td>primevul</td><td>pigz_CVE-2015-1191</td><td>infra_failed</td><td></td><td>1.066</td></tr>
+<tr><td>primevul</td><td>qemu_CVE-2013-6399</td><td>infra_failed</td><td></td><td>1.129</td></tr>
+<tr><td>primevul</td><td>qemu_CVE-2017-8284</td><td>infra_failed</td><td></td><td>1.121</td></tr>
+<tr><td>primevul</td><td>qemu_CVE-2013-4537</td><td>infra_failed</td><td></td><td>1.157</td></tr>
+<tr><td>primevul</td><td>uftpd_CVE-2020-5221</td><td>infra_failed</td><td></td><td>1.059</td></tr>
+<tr><td>primevul</td><td>ytnef_CVE-2017-6802</td><td>infra_failed</td><td></td><td>1.104</td></tr>
+<tr><td>primevul</td><td>xrootd_CVE-2017-1000215</td><td>infra_failed</td><td></td><td>1.109</td></tr>
+<tr><td>primevul</td><td>torque_CVE-2013-4495</td><td>infra_failed</td><td></td><td>1.095</td></tr>
+<tr><td>primevul</td><td>poco_CVE-2017-1000472</td><td>infra_failed</td><td></td><td>1.146</td></tr>
+<tr><td>primevul</td><td>vim_CVE-2019-12735</td><td>infra_failed</td><td></td><td>1.107</td></tr></tbody>
+      </table>
+    </section>
+  </main>
+</body>
+</html>

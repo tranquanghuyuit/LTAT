@@ -1,0 +1,15 @@
+$ C:\Users\HuyTran\AppData\Local\Programs\Python\Python311\python.exe main.py --dataset demo-java --project demo-path-traversal --model demo-replay --budget 2.0 --timeout 900 --verbose
+
+C:\Users\HuyTran\AppData\Local\Programs\Python\Python311\Lib\site-packages\pydantic\_internal\_config.py:386: UserWarning: Valid config keys have changed in V2:
+* 'fields' has been removed
+  warnings.warn(message, UserWarning)
+Traceback (most recent call last):
+  File "D:\UIT\Lap_Trinh_An_Toan\Đồ Án\icse-26\main.py", line 225, in <module>
+    engine = AgentEngine(dataset=args.dataset,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\UIT\Lap_Trinh_An_Toan\Đồ Án\icse-26\vuln_agent\core\engine.py", line 23, in __init__
+    self.model = get_model_from_name(model, logger)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\UIT\Lap_Trinh_An_Toan\Đồ Án\icse-26\vuln_agent\models\__init__.py", line 29, in get_model_from_name
+    raise NotImplementedError("Unknown model name")
+NotImplementedError: Unknown model name

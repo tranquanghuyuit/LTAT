@@ -1,0 +1,1168 @@
+From https://github.com/ImageMagick/ImageMagick
+ * branch            fc6080f1321fd21e86ef916195cc110b05d9effb -> FETCH_HEAD
+Note: switching to 'FETCH_HEAD'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+HEAD is now at fc6080f Coder path traversal is not authorized, bug report provided by Masaaki Chida
+From https://github.com/ImageMagick/ImageMagick
+ * branch            96b300c1bf3b213e8e7331ba54de1836b665cef3 -> FETCH_HEAD
+Warning: you are leaving 1 commit behind, not connected to
+any of your branches:
+
+  fc6080f Coder path traversal is not authorized, bug report provided by Masaaki Chida
+
+If you want to keep it by creating a new branch, this may be a good time
+to do so with:
+
+ git branch <new-branch-name> fc6080f
+
+HEAD is now at 96b300c ...
+From https://github.com/mm2/Little-CMS
+ * branch            fefaaa43c382eee632ea3ad0cfa915335140e1db -> FETCH_HEAD
+Note: switching to 'FETCH_HEAD'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+HEAD is now at fefaaa4 Fix a double free on error recovering
+From https://github.com/mm2/Little-CMS
+ * branch            3d38474e46dc0885877d75361d082768474f3f72 -> FETCH_HEAD
+Warning: you are leaving 1 commit behind, not connected to
+any of your branches:
+
+  fefaaa4 Fix a double free on error recovering
+
+If you want to keep it by creating a new branch, this may be a good time
+to do so with:
+
+ git branch <new-branch-name> fefaaa4
+
+HEAD is now at 3d38474 Fix for 2.5 release
+From https://github.com/Sigil-Ebook/Sigil
+ * branch            0979ba8d10c96ebca330715bfd4494ea0e019a8f -> FETCH_HEAD
+Note: switching to 'FETCH_HEAD'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+HEAD is now at 0979ba8 harden plugin unzipping to zip-slip attacks
+From https://github.com/Sigil-Ebook/Sigil
+ * branch            17ea1241a98c9c8ade472ebc6770b8bf490874ab -> FETCH_HEAD
+Warning: you are leaving 1 commit behind, not connected to
+any of your branches:
+
+  0979ba8 harden plugin unzipping to zip-slip attacks
+
+If you want to keep it by creating a new branch, this may be a good time
+to do so with:
+
+ git branch <new-branch-name> 0979ba8
+
+HEAD is now at 17ea124 fix message to OPF can NOT be removed, update translations base
+fatal: unable to access 'http://git.gnome.org/browse/ekiga/': Maximum (20) redirects followed
+Cloning into 'project-sources/ekiga_CVE-2011-1830'...
+fatal: unable to access 'http://git.gnome.org/browse/ekiga/': Maximum (20) redirects followed
+From https://github.com/Exim/exim
+ * branch            d740d2111f189760593a303124ff6b9b1f83453d -> FETCH_HEAD
+error: invalid path 'test/confs/0577./aaa'
+Cloning into 'project-sources/exim_CVE-2019-10149'...
+From https://github.com/Exim/exim
+ * branch              d740d2111f189760593a303124ff6b9b1f83453d -> FETCH_HEAD
+error: invalid path 'test/confs/0577./aaa'
+fatal: unable to access 'https://git.gnome.org/browse/file-roller/': Maximum (20) redirects followed
+Cloning into 'project-sources/file-roller_CVE-2019-16680'...
+fatal: unable to access 'https://git.gnome.org/browse/file-roller/': Maximum (20) redirects followed
+From https://github.com/flatpak/flatpak
+ * branch            8279c5818425b6812523e3805bbe242fb6a5d961 -> FETCH_HEAD
+Note: switching to 'FETCH_HEAD'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+HEAD is now at 8279c58 Disallow @@ and @@u usage in desktop files
+From https://github.com/flatpak/flatpak
+ * branch            c638bf92082f852422ee0c7aa4c99e95c5f16435 -> FETCH_HEAD
+Warning: you are leaving 1 commit behind, not connected to
+any of your branches:
+
+  8279c58 Disallow @@ and @@u usage in desktop files
+
+If you want to keep it by creating a new branch, this may be a good time
+to do so with:
+
+ git branch <new-branch-name> 8279c58
+
+HEAD is now at c638bf9 Update dates in NEWS file
+From https://github.com/flatpak/flatpak
+ * branch            445bddeee657fdc8d2a0a1f0de12975400d4fc1a -> FETCH_HEAD
+Note: switching to 'FETCH_HEAD'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+HEAD is now at 445bdde Make --nofilesystem=host/home remove access to subdirs of those
+From https://github.com/flatpak/flatpak
+ * branch            54ec1a482dfc668127eaae57f135e6a8e0bc52da -> FETCH_HEAD
+Warning: you are leaving 1 commit behind, not connected to
+any of your branches:
+
+  445bdde Make --nofilesystem=host/home remove access to subdirs of those
+
+If you want to keep it by creating a new branch, this may be a good time
+to do so with:
+
+ git branch <new-branch-name> 445bdde
+
+HEAD is now at 54ec1a4 Add test for metadata validation
+From https://github.com/hexchat/hexchat
+ * branch            15600f405f2d5bda6ccf0dd73957395716e0d4d3 -> FETCH_HEAD
+Note: switching to 'FETCH_HEAD'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+HEAD is now at 15600f4 Sanitize network name for scrollback files
+From https://github.com/hexchat/hexchat
+ * branch            910851e04daad2927d6a3795205afb85e4d164e4 -> FETCH_HEAD
+Warning: you are leaving 1 commit behind, not connected to
+any of your branches:
+
+  15600f4 Sanitize network name for scrollback files
+
+If you want to keep it by creating a new branch, this may be a good time
+to do so with:
+
+ git branch <new-branch-name> 15600f4
+
+HEAD is now at 910851e perl: Fixed Windows build with VS2015u3.
+From https://github.com/facebook/hhvm
+ * branch              324701c9fd31beb4f070f1b7ef78b115fbdfec34 -> FETCH_HEAD
+Note: switching to 'FETCH_HEAD'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+HEAD is now at 324701c9 HTMLEncode strings in wddx_serialize_value()
+From https://github.com/facebook/hhvm
+ * branch                d81ad6e8711aa20abe80a3a96ed86890f5cd188c -> FETCH_HEAD
+Warning: you are leaving 1 commit behind, not connected to
+any of your branches:
+
+  324701c9f HTMLEncode strings in wddx_serialize_value()
+
+If you want to keep it by creating a new branch, this may be a good time
+to do so with:
+
+ git branch <new-branch-name> 324701c9f
+
+HEAD is now at d81ad6e87 Better fix for generate-buildinfo.sh
+From https://github.com/facebook/hhvm
+ * branch              65c95a01541dd2fbc9c978ac53bed235b5376686 -> FETCH_HEAD
+Note: switching to 'FETCH_HEAD'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+HEAD is now at 65c95a01 ZipArchive::extractTo bug 70350
+From https://github.com/facebook/hhvm
+ * branch                06f3fc8091d8da793552db0e4d9a0d4add9c0bcc -> FETCH_HEAD
+Warning: you are leaving 1 commit behind, not connected to
+any of your branches:
+
+  65c95a015 ZipArchive::extractTo bug 70350
+
+If you want to keep it by creating a new branch, this may be a good time
+to do so with:
+
+ git branch <new-branch-name> 65c95a015
+
+HEAD is now at 06f3fc809 0001 exif bug 70385
+From https://github.com/lighttpd/lighttpd1.4
+ * branch            2105dae0f9d7a964375ce681e53cb165375f84c1 -> FETCH_HEAD
+Note: switching to 'FETCH_HEAD'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+HEAD is now at 2105dae [mod_alias] security: potential path traversal with specific configs
+From https://github.com/lighttpd/lighttpd1.4
+ * branch            eb429c9c1981aaf8ab2014fe4dd230d27b2e8309 -> FETCH_HEAD
+Warning: you are leaving 1 commit behind, not connected to
+any of your branches:
+
+  2105dae [mod_alias] security: potential path traversal with specific configs
+
+If you want to keep it by creating a new branch, this may be a good time
+to do so with:
+
+ git branch <new-branch-name> 2105dae
+
+HEAD is now at eb429c9 [mod_fastcgi] fix memleak with FastCGI auth,resp (fixes #2894)
+From https://github.com/mruby/mruby
+ * branch            ff3a5ebed6ffbe3e70481531cfb969b497aa73ad -> FETCH_HEAD
+Note: switching to 'FETCH_HEAD'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+HEAD is now at ff3a5eb vm.c: should check type before hash access.
+From https://github.com/mruby/mruby
+ * branch            ecb28f4bf463483cf914c799d086b0cfff997aee -> FETCH_HEAD
+Warning: you are leaving 1 commit behind, not connected to
+any of your branches:
+
+  ff3a5eb vm.c: should check type before hash access.
+
+If you want to keep it by creating a new branch, this may be a good time
+to do so with:
+
+ git branch <new-branch-name> ff3a5eb
+
+HEAD is now at ecb28f4 load.c: add data boundary check for broken compiled binary.
+From https://github.com/muttmua/mutt
+ * branch            31eef6c766f47df8281942d19f76e35f475c781d -> FETCH_HEAD
+Note: switching to 'FETCH_HEAD'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+HEAD is now at 31eef6c Selectively cache headers.
+From https://github.com/muttmua/mutt
+ * branch            6aed28b40a0410ec47d40c8c7296d8d10bae7576 -> FETCH_HEAD
+Warning: you are leaving 1 commit behind, not connected to
+any of your branches:
+
+  31eef6c Selectively cache headers.
+
+If you want to keep it by creating a new branch, this may be a good time
+to do so with:
+
+ git branch <new-branch-name> 31eef6c
+
+HEAD is now at 6aed28b Sanitize POP bcache paths.
+From https://github.com/neomutt/neomutt
+ * branch            57971dba06346b2d7179294f4528b8d4427a7c5d -> FETCH_HEAD
+Note: switching to 'FETCH_HEAD'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+HEAD is now at 57971db Selectively cache headers
+From https://github.com/neomutt/neomutt
+ * branch            2761cab29583bbb7188cd052db5b33e7e545ed71 -> FETCH_HEAD
+Warning: you are leaving 1 commit behind, not connected to
+any of your branches:
+
+  57971db Selectively cache headers
+
+If you want to keep it by creating a new branch, this may be a good time
+to do so with:
+
+ git branch <new-branch-name> 57971db
+
+HEAD is now at 2761cab hcache: initialise queues on restore
+From https://github.com/neomutt/neomutt
+ * branch            9bfab35522301794483f8f9ed60820bdec9be59e -> FETCH_HEAD
+Note: switching to 'FETCH_HEAD'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+HEAD is now at 9bfab35 sanitise cache paths
+From https://github.com/neomutt/neomutt
+ * branch            98aad9c3f1fb281e35a966d4a9b01b60db402e7a -> FETCH_HEAD
+Warning: you are leaving 1 commit behind, not connected to
+any of your branches:
+
+  9bfab35 sanitise cache paths
+
+If you want to keep it by creating a new branch, this may be a good time
+to do so with:
+
+ git branch <new-branch-name> 9bfab35
+
+HEAD is now at 98aad9c Do not interrupt switch fallthrough
+From https://github.com/akrennmair/newsbeuter
+ * branch            c8fea2f60c18ed30bdd1bb6f798e994e51a58260 -> FETCH_HEAD
+Note: switching to 'FETCH_HEAD'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+HEAD is now at c8fea2f Work around shell code in podcast names (#598)
+From https://github.com/akrennmair/newsbeuter
+ * branch            1bc93b8d12a48279a11d8ee3613d31cc04e55ed5 -> FETCH_HEAD
+Warning: you are leaving 1 commit behind, not connected to
+any of your branches:
+
+  c8fea2f Work around shell code in podcast names (#598)
+
+If you want to keep it by creating a new branch, this may be a good time
+to do so with:
+
+ git branch <new-branch-name> c8fea2f
+
+HEAD is now at 1bc93b8 Add 2.10 entry to changelog
+From https://github.com/ntp-project/ntp
+ * branch            184516e143ce4448ddb5b9876dd372008cc779f6 -> FETCH_HEAD
+Note: switching to 'FETCH_HEAD'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+HEAD is now at 184516e [TALOS-CAN-0062] prevent directory traversal for VMS, too, when using 'saveconfig' command.
+From https://github.com/ntp-project/ntp
+ * branch            8482b536f9494a5d45196ab5b7e13040f5940261 -> FETCH_HEAD
+Warning: you are leaving 1 commit behind, not connected to
+any of your branches:
+
+  184516e [TALOS-CAN-0062] prevent directory traversal for VMS, too, when using 'saveconfig' command.
+
+If you want to keep it by creating a new branch, this may be a good time
+to do so with:
+
+ git branch <new-branch-name> 184516e
+
+HEAD is now at 8482b53 [TALOS-CAN-0064] signed/unsiged clash could lead to buffer overun
+From https://github.com/AcademySoftwareFoundation/openexr
+ * branch            8b5370c688a7362673c3a5256d93695617a4cd9a -> FETCH_HEAD
+Note: switching to 'FETCH_HEAD'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+HEAD is now at 8b5370c Fix #491, issue with part number range check reconstructing chunk offset table
+From https://github.com/AcademySoftwareFoundation/openexr
+ * branch            d5800c14296527b3540da7aefd28b5937158d2cc -> FETCH_HEAD
+Warning: you are leaving 1 commit behind, not connected to
+any of your branches:
+
+  8b5370c Fix #491, issue with part number range check reconstructing chunk offset table
+
+If you want to keep it by creating a new branch, this may be a good time
+to do so with:
+
+ git branch <new-branch-name> 8b5370c
+
+HEAD is now at d5800c1 removed logo, that didn't work.
+From https://github.com/php/php-src
+ * branch            b585a3aed7880a5fa5c18e2b838fc96f40e075bd -> FETCH_HEAD
+Note: switching to 'FETCH_HEAD'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+HEAD is now at b585a3a Fix for bug #68710 (Use After Free Vulnerability in PHP's unserialize())
+From https://github.com/php/php-src
+ * branch              f9ad3086693fce680fbe246e4a45aa92edd2ac35 -> FETCH_HEAD
+Warning: you are leaving 1 commit behind, not connected to
+any of your branches:
+
+  b585a3ae Fix for bug #68710 (Use After Free Vulnerability in PHP's unserialize())
+
+If you want to keep it by creating a new branch, this may be a good time
+to do so with:
+
+ git branch <new-branch-name> b585a3ae
+
+HEAD is now at f9ad3086 FIx bug #68618 (out of bounds read crashes php-cgi)
+From https://github.com/php/php-src
+ * branch              996faf964bba1aec06b153b370a7f20d3dd2bb8b -> FETCH_HEAD
+Note: switching to 'FETCH_HEAD'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+HEAD is now at 996faf96 Update header handling to RFC 7230
+From https://github.com/php/php-src
+ * branch              d8bc34942d4f94cecdcbc63aa0772c5717525279 -> FETCH_HEAD
+Warning: you are leaving 1 commit behind, not connected to
+any of your branches:
+
+  996faf96 Update header handling to RFC 7230
+
+If you want to keep it by creating a new branch, this may be a good time
+to do so with:
+
+ git branch <new-branch-name> 996faf96
+
+HEAD is now at d8bc3494 fix TS build
+From https://github.com/php/php-src
+ * branch              23b057742e3cf199612fa8050ae86cae675e214e -> FETCH_HEAD
+Note: switching to 'FETCH_HEAD'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+HEAD is now at 23b05774 Fix for bug #76582
+From https://github.com/php/php-src
+ * branch              1ba3314335b8bb7c86c24443588d5ef9c55d4a44 -> FETCH_HEAD
+Warning: you are leaving 1 commit behind, not connected to
+any of your branches:
+
+  23b05774 Fix for bug #76582
+
+If you want to keep it by creating a new branch, this may be a good time
+to do so with:
+
+ git branch <new-branch-name> 23b05774
+
+HEAD is now at 1ba33143 5.6.38 will be next
+From https://github.com/php/php-src
+ * branch              4e3f55c36272a5f29b50e1924b78e9db1b23f214 -> FETCH_HEAD
+Note: switching to 'FETCH_HEAD'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+HEAD is now at 4e3f55c3 Fix bug #74782: remove file name from output to avoid XSS
+From https://github.com/php/php-src
+ * branch              f03943129b18fac7bbb0801eef8298e13cfce106 -> FETCH_HEAD
+Warning: you are leaving 1 commit behind, not connected to
+any of your branches:
+
+  4e3f55c3 Fix bug #74782: remove file name from output to avoid XSS
+
+If you want to keep it by creating a new branch, this may be a good time
+to do so with:
+
+ git branch <new-branch-name> 4e3f55c3
+
+HEAD is now at f0394312 Fixed bug #75571: Potential infinite loop in gdImageCreateFromGifCtx
+From https://github.com/madler/pigz
+ * branch            fdad1406b3ec809f4954ff7cdf9e99eb18c2458f -> FETCH_HEAD
+Note: switching to 'FETCH_HEAD'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+HEAD is now at fdad140 When decompressing with -N or -NT, strip any path from header name.
+From https://github.com/madler/pigz
+ * branch            e5318b2cd88f1cb74c0bbce8a618c2b72ec263fb -> FETCH_HEAD
+Warning: you are leaving 1 commit behind, not connected to
+any of your branches:
+
+  fdad140 When decompressing with -N or -NT, strip any path from header name.
+
+If you want to keep it by creating a new branch, this may be a good time
+to do so with:
+
+ git branch <new-branch-name> fdad140
+
+HEAD is now at e5318b2 Simplify justname().
+From https://github.com/pocoproject/poco
+ * branch            bb7e5feece68ccfd8660caee93da25c5c39a4707 -> FETCH_HEAD
+Note: switching to 'FETCH_HEAD'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+HEAD is now at bb7e5fe merge zip entry absolute path vulnerability fix (#1968) from develop
+From https://github.com/pocoproject/poco
+ * branch            646c22c58653151013a29147acd8c8f29911f0a8 -> FETCH_HEAD
+Warning: you are leaving 1 commit behind, not connected to
+any of your branches:
+
+  bb7e5fe merge zip entry absolute path vulnerability fix (#1968) from develop
+
+If you want to keep it by creating a new branch, this may be a good time
+to do so with:
+
+ git branch <new-branch-name> bb7e5fe
+
+HEAD is now at 646c22c GH #1412: added Poco::DigestEngine::constantTimeEquals()
+From https://github.com/bonzini/qemu
+ * branch            a9c380db3b8c6af19546a68145c8d1438a09c92b -> FETCH_HEAD
+Note: switching to 'FETCH_HEAD'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+HEAD is now at a9c380d ssi-sd: fix buffer overrun on invalid state load
+From https://github.com/bonzini/qemu
+ * branch            767adce2d9cd397de3418caa16be35ea18d56f22 -> FETCH_HEAD
+Warning: you are leaving 1 commit behind, not connected to
+any of your branches:
+
+  a9c380d ssi-sd: fix buffer overrun on invalid state load
+
+If you want to keep it by creating a new branch, this may be a good time
+to do so with:
+
+ git branch <new-branch-name> a9c380d
+
+HEAD is now at 767adce savevm: Ignore minimum_version_id_old if there is no load_state_old
+From https://github.com/bonzini/qemu
+ * branch            4b53c2c72cb5541cf394033b528a6fe2a86c0ac1 -> FETCH_HEAD
+Note: switching to 'FETCH_HEAD'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+HEAD is now at 4b53c2c virtio: avoid buffer overrun on incoming migration
+From https://github.com/bonzini/qemu
+ * branch            d2ef4b61fe6d33d2a5dcf100a9b9440de341ad62 -> FETCH_HEAD
+Warning: you are leaving 1 commit behind, not connected to
+any of your branches:
+
+  4b53c2c virtio: avoid buffer overrun on incoming migration
+
+If you want to keep it by creating a new branch, this may be a good time
+to do so with:
+
+ git branch <new-branch-name> 4b53c2c
+
+HEAD is now at d2ef4b6 vmstate: fix buffer overflow in target-arm/machine.c
+From https://github.com/bonzini/qemu
+ * branch            30663fd26c0307e414622c7a8607fbc04f92ec14 -> FETCH_HEAD
+Note: switching to 'FETCH_HEAD'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+HEAD is now at 30663fd tcg/i386: Check the size of instruction being translated
+From https://github.com/bonzini/qemu
+ * branch            71407786054cad26de7ef66718b2a57a4bcb49b5 -> FETCH_HEAD
+Warning: you are leaving 1 commit behind, not connected to
+any of your branches:
+
+  30663fd tcg/i386: Check the size of instruction being translated
+
+If you want to keep it by creating a new branch, this may be a good time
+to do so with:
+
+ git branch <new-branch-name> 30663fd
+
+HEAD is now at 7140778 virtio-scsi: Fix acquire/release in dataplane handlers
+From https://github.com/radare/radare2
+ * branch            5411543a310a470b1257fb93273cdd6e8dfcb3af -> FETCH_HEAD
+Note: switching to 'FETCH_HEAD'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+HEAD is now at 5411543 More fixes for the CVE-2019-14745
+From https://github.com/radare/radare2
+ * branch            7b8df7f5a20afcda6ed5c0ee917aaae277437871 -> FETCH_HEAD
+Warning: you are leaving 1 commit behind, not connected to
+any of your branches:
+
+  5411543 More fixes for the CVE-2019-14745
+
+If you want to keep it by creating a new branch, this may be a good time
+to do so with:
+
+ git branch <new-branch-name> 5411543
+
+HEAD is now at 7b8df7f Fix double-free in bin-relocs
+From https://github.com/samba-team/samba
+ * branch            94295b7aa22d2544af5323bca70d3dcb97fd7c64 -> FETCH_HEAD
+Note: switching to 'FETCH_HEAD'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+HEAD is now at 94295b7 CVE-2016-2019: s3:libsmb: add comment regarding smbXcli_session_is_guest() with mandatory signing
+From https://github.com/samba-team/samba
+ * branch              46b5e4aca6adb12a27efaad3bfe66c2d8a82ec95 -> FETCH_HEAD
+Warning: you are leaving 1 commit behind, not connected to
+any of your branches:
+
+  94295b7a CVE-2016-2019: s3:libsmb: add comment regarding smbXcli_session_is_guest() with mandatory signing
+
+If you want to keep it by creating a new branch, this may be a good time
+to do so with:
+
+ git branch <new-branch-name> 94295b7a
+
+HEAD is now at 46b5e4ac CVE-2016-2019: libcli/smb: don't allow guest sessions if we require signing
+From https://github.com/shadowsocks/shadowsocks-libev
+ * branch            c67d275803dc6ea22c558d06b1f7ba9f94cd8de3 -> FETCH_HEAD
+Note: switching to 'FETCH_HEAD'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+HEAD is now at c67d275 Fix #1734
+From https://github.com/shadowsocks/shadowsocks-libev
+ * branch            10a2d3e3cd76b148d5f5996f06267cc40e62cac5 -> FETCH_HEAD
+Warning: you are leaving 1 commit behind, not connected to
+any of your branches:
+
+  c67d275 Fix #1734
+
+If you want to keep it by creating a new branch, this may be a good time
+to do so with:
+
+ git branch <new-branch-name> c67d275
+
+HEAD is now at 10a2d3e Fix #1693
+From https://github.com/adaptivecomputing/torque
+ * branch            64da0af7ed27284f3397081313850bba270593db -> FETCH_HEAD
+Note: switching to 'FETCH_HEAD'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+HEAD is now at 64da0af Fix CVE 2013-4495. Note: this patch has been verified as fixing this security hole but has not received other regression testing.
+From https://github.com/adaptivecomputing/torque
+ * branch            07df4fab2916a8d1d014a14bac037daf344676bf -> FETCH_HEAD
+Warning: you are leaving 1 commit behind, not connected to
+any of your branches:
+
+  64da0af Fix CVE 2013-4495. Note: this patch has been verified as fixing this security hole but has not received other regression testing.
+
+If you want to keep it by creating a new branch, this may be a good time
+to do so with:
+
+ git branch <new-branch-name> 64da0af
+
+HEAD is now at 07df4fa TRQ-2098. Fix a port issue.
+From https://github.com/troglobit/uftpd
+ * branch            455b47d3756aed162d2d0ef7f40b549f3b5b30fe -> FETCH_HEAD
+Note: switching to 'FETCH_HEAD'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+HEAD is now at 455b47d FTP/TFTP: Fix directory traversal regression, reported by Aaron Esau
+From https://github.com/troglobit/uftpd
+ * branch            0fb2c031ce0ace07cc19cd2cb2143c4b5a63c9dd -> FETCH_HEAD
+Warning: you are leaving 1 commit behind, not connected to
+any of your branches:
+
+  455b47d FTP/TFTP: Fix directory traversal regression, reported by Aaron Esau
+
+If you want to keep it by creating a new branch, this may be a good time
+to do so with:
+
+ git branch <new-branch-name> 455b47d
+
+HEAD is now at 0fb2c03 FTP: Fix buffer overflow in PORT parser, reported by Aaron Esau
+From https://github.com/NLnetLabs/unbound
+ * branch            34e52a4313d59b9d57e928c44300fd81e1a48910 -> FETCH_HEAD
+Note: switching to 'FETCH_HEAD'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+HEAD is now at 34e52a4 Fix CVE-2019-18934, shell execution in ipsecmod.
+From https://github.com/NLnetLabs/unbound
+ * branch            b83d9f8d0481918253ef178629daccc2e66afe93 -> FETCH_HEAD
+Warning: you are leaving 1 commit behind, not connected to
+any of your branches:
+
+  34e52a4 Fix CVE-2019-18934, shell execution in ipsecmod.
+
+If you want to keep it by creating a new branch, this may be a good time
+to do so with:
+
+ git branch <new-branch-name> 34e52a4
+
+HEAD is now at b83d9f8 branch for 1.9.5 is based on the 1.9.4 release, set the version number.
+From https://github.com/vim/vim
+ * branch            53575521406739cf20bbe4e384d88e7dca11f040 -> FETCH_HEAD
+Note: switching to 'FETCH_HEAD'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+HEAD is now at 5357552 patch 8.1.1365: source command doesn't check for the sandbox
+From https://github.com/vim/vim
+ * branch            5c017b2de28d19dfa4af58b8973e32f31bb1477e -> FETCH_HEAD
+Warning: you are leaving 1 commit behind, not connected to
+any of your branches:
+
+  5357552 patch 8.1.1365: source command doesn't check for the sandbox
+
+If you want to keep it by creating a new branch, this may be a good time
+to do so with:
+
+ git branch <new-branch-name> 5357552
+
+HEAD is now at 5c017b2 patch 8.1.1364: design for popup window support needs more details
+From https://github.com/wkhtmltopdf/wkhtmltopdf
+ * branch            2a5f25077895fb075812c0f599326f079a59d6cf -> FETCH_HEAD
+Note: switching to 'FETCH_HEAD'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+HEAD is now at 2a5f250 BREAKING CHANGE: block local filesystem access by default
+From https://github.com/wkhtmltopdf/wkhtmltopdf
+ * branch            57c23e01ea42a5a63d8d75647d98149819b6d38a -> FETCH_HEAD
+Warning: you are leaving 1 commit behind, not connected to
+any of your branches:
+
+  2a5f250 BREAKING CHANGE: block local filesystem access by default
+
+If you want to keep it by creating a new branch, this may be a good time
+to do so with:
+
+ git branch <new-branch-name> 2a5f250
+
+HEAD is now at 57c23e0 add downloads for Debian 10 and CentOS 8
+From https://github.com/xrootd/xrootd
+ * branch            befa2e627a5a33a38c92db3e57c07d8246a24acf -> FETCH_HEAD
+Note: switching to 'FETCH_HEAD'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+HEAD is now at befa2e6 secgsi: do not build/package libXrdSecgsiGMAPLDAP-4.so
+From https://github.com/xrootd/xrootd
+ * branch            a315fd268709f2aa01b85b7be03a71a13f278c21 -> FETCH_HEAD
+Warning: you are leaving 1 commit behind, not connected to
+any of your branches:
+
+  befa2e6 secgsi: do not build/package libXrdSecgsiGMAPLDAP-4.so
+
+If you want to keep it by creating a new branch, this may be a good time
+to do so with:
+
+ git branch <new-branch-name> befa2e6
+
+HEAD is now at a315fd2 Remove unnecessary include files for clarity.
+From https://github.com/Yeraze/ytnef
+ * branch            22f8346c8d4f0020a40d9f258fdb3bfc097359cc -> FETCH_HEAD
+Note: switching to 'FETCH_HEAD'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+HEAD is now at 22f8346 Added safety check for Compressed RTF Streams
+From https://github.com/Yeraze/ytnef
+ * branch            a34760f1d96e67ad4e68dce9a0741091cc7ed77b -> FETCH_HEAD
+Warning: you are leaving 1 commit behind, not connected to
+any of your branches:
+
+  22f8346 Added safety check for Compressed RTF Streams
+
+If you want to keep it by creating a new branch, this may be a good time
+to do so with:
+
+ git branch <new-branch-name> 22f8346
+
+HEAD is now at a34760f Added CVE numbers of recent security fixes

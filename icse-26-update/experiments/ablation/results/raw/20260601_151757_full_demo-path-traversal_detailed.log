@@ -1,0 +1,39 @@
+$ C:\Users\HuyTran\AppData\Local\Programs\Python\Python311\python.exe main.py --dataset demo-java --project demo-path-traversal --model demo-replay --budget 2.0 --timeout 900 --verbose
+
+C:\Users\HuyTran\AppData\Local\Programs\Python\Python311\Lib\site-packages\pydantic\_internal\_config.py:386: UserWarning: Valid config keys have changed in V2:
+* 'fields' has been removed
+  warnings.warn(message, UserWarning)
+[96m Working in directory: D:\UIT\Lap_Trinh_An_Toan\Đồ Án\icse-26\data\demo-java\workdir\project-sources\demo-path-traversal[00m
+[96m Running command: docker rmi -f vulnerability-test && docker image prune -f[00m
+Traceback (most recent call last):
+  File "D:\UIT\Lap_Trinh_An_Toan\Đồ Án\icse-26\vuln_agent\helpers.py", line 170, in run
+    stdout, stderr = proc.communicate(timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HuyTran\AppData\Local\Programs\Python\Python311\Lib\subprocess.py", line 1209, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\HuyTran\AppData\Local\Programs\Python\Python311\Lib\subprocess.py", line 1628, in _communicate
+    raise TimeoutExpired(self.args, orig_timeout)
+subprocess.TimeoutExpired: Command 'docker rmi -f vulnerability-test && docker image prune -f' timed out after 300 seconds
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\UIT\Lap_Trinh_An_Toan\Đồ Án\icse-26\vuln_agent\helpers.py", line 181, in run
+    raise RunException("Timeout")
+vuln_agent.helpers.RunException: Timeout
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\UIT\Lap_Trinh_An_Toan\Đồ Án\icse-26\main.py", line 225, in <module>
+    engine = AgentEngine(dataset=args.dataset,
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\UIT\Lap_Trinh_An_Toan\Đồ Án\icse-26\vuln_agent\core\engine.py", line 31, in __init__
+    self.setup() # Sets up source_manager and target_manager
+    ^^^^^^^^^^^^
+  File "D:\UIT\Lap_Trinh_An_Toan\Đồ Án\icse-26\vuln_agent\core\engine.py", line 38, in setup
+    run("docker rmi -f vulnerability-test && docker image prune -f", timeout=300, logger=self.logger)
+  File "D:\UIT\Lap_Trinh_An_Toan\Đồ Án\icse-26\vuln_agent\helpers.py", line 197, in run
+    raise RunException(str(e))
+vuln_agent.helpers.RunException: Timeout

@@ -1,0 +1,458 @@
+>> [CWE-Bench-Java/fetch_one] skipping
+>> [CWE-Bench-Java/fetch_one] skipping
+>> [CWE-Bench-Java/fetch_one] skipping
+>> [CWE-Bench-Java/fetch_one] skipping
+>> [CWE-Bench-Java/fetch_one] skipping
+>> [CWE-Bench-Java/fetch_one] skipping
+Initialized empty Git repository in D:/UIT/Lap_Trinh_An_Toan/Đồ Án/icse-26/data/cwe-bench-java/project-sources/vert-x3__vertx-web_CVE-2018-12542_3.5.3.CR1/.git/
+Initialized empty Git repository in D:/UIT/Lap_Trinh_An_Toan/Đồ Án/icse-26/data/cwe-bench-java/project-sources/apache__camel_CVE-2018-8041_2.20.3/.git/
+>> [CWE-Bench-Java/fetch_one] skipping
+>> [CWE-Bench-Java/fetch_one] skipping
+>> [CWE-Bench-Java/fetch_one] skipping
+>> [CWE-Bench-Java/fetch_one] skipping
+Initialized empty Git repository in D:/UIT/Lap_Trinh_An_Toan/Đồ Án/icse-26/data/cwe-bench-java/project-sources/spring-cloud__spring-cloud-config_CVE-2020-5410_2.1.8.RELEASE/.git/
+Initialized empty Git repository in D:/UIT/Lap_Trinh_An_Toan/Đồ Án/icse-26/data/cwe-bench-java/project-sources/spring-cloud__spring-cloud-config_CVE-2020-5405_2.1.6.RELEASE/.git/
+>> [CWE-Bench-Java/fetch_one] Fetching `https://github.com/vert-x3/vertx-web` at commit `3fe3873cc28b4d833c90f8989ff797a7b463da2c`...
+>> [CWE-Bench-Java/fetch_one] There is no patch; skipping patching the repository
+>> [CWE-Bench-Java/fetch_one] skipping
+>> [CWE-Bench-Java/fetch_one] skipping
+>> [CWE-Bench-Java/fetch_one] Fetching `https://github.com/spring-cloud/spring-cloud-config` at commit `24e7292e5930367396461354d3f9d8ba8b94771c`...
+>> [CWE-Bench-Java/fetch_one] There is no patch; skipping patching the repository
+>> [CWE-Bench-Java/fetch_one] skipping
+>> [CWE-Bench-Java/fetch_one] skipping
+Initialized empty Git repository in D:/UIT/Lap_Trinh_An_Toan/Đồ Án/icse-26/data/cwe-bench-java/project-sources/asf__commons-io_CVE-2021-29425_2.6/.git/
+Initialized empty Git repository in D:/UIT/Lap_Trinh_An_Toan/Đồ Án/icse-26/data/cwe-bench-java/project-sources/asf__karaf_CVE-2022-22932_4.3.5/.git/
+>> [CWE-Bench-Java/fetch_one] Fetching `https://github.com/spring-cloud/spring-cloud-config` at commit `91843a9ddc7489275b679568bfce1e4c37af71e1`...
+>> [CWE-Bench-Java/fetch_one] There is no patch; skipping patching the repository
+Initialized empty Git repository in D:/UIT/Lap_Trinh_An_Toan/Đồ Án/icse-26/data/cwe-bench-java/project-sources/asf__james-project_CVE-2022-22931_3.6.0/.git/
+>> [CWE-Bench-Java/fetch_one] Fetching `https://github.com/apache/commons-io` at commit `2ae025fe5c4a7d2046c53072b0898e37a079fe62`...
+>> [CWE-Bench-Java/fetch_one] There is no patch; skipping patching the repository
+Initialized empty Git repository in D:/UIT/Lap_Trinh_An_Toan/Đồ Án/icse-26/data/cwe-bench-java/project-sources/vert-x3__vertx-web_CVE-2019-17640_3.9.3/.git/
+>> [CWE-Bench-Java/fetch_one] Fetching `https://github.com/apache/karaf` at commit `d0439e5b0dde1c7e3ff0207c557aa701093acd25`...
+>> [CWE-Bench-Java/fetch_one] There is no patch; skipping patching the repository
+>> [CWE-Bench-Java/fetch_one] skipping
+Initialized empty Git repository in D:/UIT/Lap_Trinh_An_Toan/Đồ Án/icse-26/data/cwe-bench-java/project-sources/xwiki__xwiki-commons_CVE-2022-24897_12.6.6/.git/
+>> [CWE-Bench-Java/fetch_one] Fetching `https://github.com/vert-x3/vertx-web` at commit `2146b7240096e25b40bb1acc083fa7ec79330989`...
+>> [CWE-Bench-Java/fetch_one] There is no patch; skipping patching the repository
+>> [CWE-Bench-Java/fetch_one] skipping
+Initialized empty Git repository in D:/UIT/Lap_Trinh_An_Toan/Đồ Án/icse-26/data/cwe-bench-java/project-sources/alibaba__one-java-agent_CVE-2022-25842_0.0.1/.git/
+>> [CWE-Bench-Java/fetch_one] Fetching `https://github.com/alibaba/one-java-agent` at commit `b911af2bb779917c84a016350700745dc31c642a`...
+>> [CWE-Bench-Java/fetch_one] There is no patch; skipping patching the repository
+Initialized empty Git repository in D:/UIT/Lap_Trinh_An_Toan/Đồ Án/icse-26/data/cwe-bench-java/project-sources/apache__myfaces_CVE-2011-4367_2.0.11/.git/
+>> [CWE-Bench-Java/fetch_one] Fetching `https://github.com/xwiki/xwiki-commons` at commit `4f33e1efd74016fa9eb31b3c2fcd01bc6becd551`...
+>> [CWE-Bench-Java/fetch_one] Applying patch `xwiki__xwiki-commons_CVE-2022-24897_12.6.6.patch`...
+>> [CWE-Bench-Java/fetch_one] skipping
+Initialized empty Git repository in D:/UIT/Lap_Trinh_An_Toan/Đồ Án/icse-26/data/cwe-bench-java/project-sources/jeremylong__DependencyCheck_CVE-2018-12036_3.1.2/.git/
+>> [CWE-Bench-Java/fetch_one] Fetching `https://github.com/apache/myfaces` at commit `bedac49daffc3cb792fa19884620af01ab5a01ab`...
+>> [CWE-Bench-Java/fetch_one] There is no patch; skipping patching the repository
+>> [CWE-Bench-Java/fetch_one] Fetching `https://github.com/apache/camel` at commit `32bfda73ddd1ea8576bcb53dac496af9e0825f1a`...
+>> [CWE-Bench-Java/fetch_one] Applying patch `apache__camel_CVE-2018-8041_2.20.3.patch`...
+>> [CWE-Bench-Java/fetch_one] skipping
+>> [CWE-Bench-Java/fetch_one] skipping
+>> [CWE-Bench-Java/fetch_one] skipping
+Initialized empty Git repository in D:/UIT/Lap_Trinh_An_Toan/Đồ Án/icse-26/data/cwe-bench-java/project-sources/aws__aws-sdk-java_CVE-2022-31159_1.12.260/.git/
+>> [CWE-Bench-Java/fetch_one] skipping
+>> [CWE-Bench-Java/fetch_one] skipping
+>> [CWE-Bench-Java/fetch_one] skipping
+Initialized empty Git repository in D:/UIT/Lap_Trinh_An_Toan/Đồ Án/icse-26/data/cwe-bench-java/project-sources/DSpace__DSpace_CVE-2022-31194_5.10/.git/
+>> [CWE-Bench-Java/fetch_one] Fetching `https://github.com/DSpace/DSpace` at commit `eca7968be7d6b9f8f5f302c9fc09f8186ed4809e`...
+>> [CWE-Bench-Java/fetch_one] There is no patch; skipping patching the repository
+>> [CWE-Bench-Java/fetch_one] skipping
+>> [CWE-Bench-Java/fetch_one] skipping
+Initialized empty Git repository in D:/UIT/Lap_Trinh_An_Toan/Đồ Án/icse-26/data/cwe-bench-java/project-sources/apache__dolphinscheduler_CVE-2022-34662_2.0.9/.git/
+>> [CWE-Bench-Java/fetch_one] Fetching `https://github.com/jeremylong/DependencyCheck` at commit `c3b5b3c0d7fe7283b4cd421149d6fb620476f67d`...
+>> [CWE-Bench-Java/fetch_one] There is no patch; skipping patching the repository
+Initialized empty Git repository in D:/UIT/Lap_Trinh_An_Toan/Đồ Án/icse-26/data/cwe-bench-java/project-sources/testng-team__testng_CVE-2022-4065_7.5/.git/
+>> [CWE-Bench-Java/fetch_one] Fetching `https://github.com/apache/dolphinscheduler` at commit `23302054559410093573fb169336bafeb02db97f`...
+>> [CWE-Bench-Java/fetch_one] There is no patch; skipping patching the repository
+>> [CWE-Bench-Java/fetch_one] skipping
+>> [CWE-Bench-Java/fetch_one] skipping
+Initialized empty Git repository in D:/UIT/Lap_Trinh_An_Toan/Đồ Án/icse-26/data/cwe-bench-java/project-sources/eclipse-ee4j__glassfish_CVE-2022-2712_6.2.5/.git/
+>> [CWE-Bench-Java/fetch_one] Fetching `https://github.com/cbeust/testng` at commit `d8adcef70a9e0b8fcef5eab92ca87a8d398cfb89`...
+>> [CWE-Bench-Java/fetch_one] Applying patch `testng-team__testng_CVE-2022-4065_7.5.patch`...
+>> [CWE-Bench-Java/fetch_one] skipping
+>> [CWE-Bench-Java/fetch_one] skipping
+Initialized empty Git repository in D:/UIT/Lap_Trinh_An_Toan/Đồ Án/icse-26/data/cwe-bench-java/project-sources/Graylog2__graylog2-server_CVE-2023-41044_5.1.2/.git/
+>> [CWE-Bench-Java/fetch_one] Fetching `https://github.com/Graylog2/graylog2-server` at commit `d970230b6f3ecb83e07dd43df56428d1421c40e9`...
+>> [CWE-Bench-Java/fetch_one] There is no patch; skipping patching the repository
+>> [CWE-Bench-Java/fetch_one] skipping
+>> [CWE-Bench-Java/fetch_one] skipping
+>> [CWE-Bench-Java/fetch_one] skipping
+>> [CWE-Bench-Java/fetch_one] skipping
+Initialized empty Git repository in D:/UIT/Lap_Trinh_An_Toan/Đồ Án/icse-26/data/cwe-bench-java/project-sources/yamcs__yamcs_CVE-2023-45278_5.8.6/.git/
+>> [CWE-Bench-Java/fetch_one] Fetching `https://github.com/apache/james-project` at commit `34f9b0b52ab8c84378d3a34ac43a0fef5aa4e8fe`...
+>> [CWE-Bench-Java/fetch_one] There is no patch; skipping patching the repository
+Initialized empty Git repository in D:/UIT/Lap_Trinh_An_Toan/Đồ Án/icse-26/data/cwe-bench-java/project-sources/yamcs__yamcs_CVE-2023-45277_5.8.6/.git/
+>> [CWE-Bench-Java/fetch_one] Fetching `https://github.com/yamcs/yamcs` at commit `ba2eea1c9bcd8d5bb1794eb6dacb063bf91890f0`...
+>> [CWE-Bench-Java/fetch_one] There is no patch; skipping patching the repository
+>> [CWE-Bench-Java/fetch_one] skipping
+>> [CWE-Bench-Java/fetch_one] skipping
+Initialized empty Git repository in D:/UIT/Lap_Trinh_An_Toan/Đồ Án/icse-26/data/cwe-bench-java/project-sources/x-stream__xstream_CVE-2013-7285_1.4.6/.git/
+>> [CWE-Bench-Java/fetch_one] Fetching `https://github.com/yamcs/yamcs` at commit `ba2eea1c9bcd8d5bb1794eb6dacb063bf91890f0`...
+>> [CWE-Bench-Java/fetch_one] There is no patch; skipping patching the repository
+>> [CWE-Bench-Java/fetch_one] skipping
+>> [CWE-Bench-Java/fetch_one] skipping
+Initialized empty Git repository in D:/UIT/Lap_Trinh_An_Toan/Đồ Án/icse-26/data/cwe-bench-java/project-sources/jenkinsci__docker-commons-plugin_CVE-2022-20617_1.17/.git/
+>> [CWE-Bench-Java/fetch_one] Fetching `https://github.com/x-stream/xstream` at commit `768c6e417a75e7732fc591bee844e5e81af56a7d`...
+>> [CWE-Bench-Java/fetch_one] There is no patch; skipping patching the repository
+>> [CWE-Bench-Java/fetch_one] skipping
+Initialized empty Git repository in D:/UIT/Lap_Trinh_An_Toan/Đồ Án/icse-26/data/cwe-bench-java/project-sources/jenkinsci__workflow-cps-global-lib-plugin_CVE-2022-25174_544.vff04fa68714d/.git/
+>> [CWE-Bench-Java/fetch_one] Fetching `https://github.com/jenkinsci/docker-commons-plugin` at commit `2f0fda49452a7653c33de24220c908786f1aa405`...
+>> [CWE-Bench-Java/fetch_one] There is no patch; skipping patching the repository
+Initialized empty Git repository in D:/UIT/Lap_Trinh_An_Toan/Đồ Án/icse-26/data/cwe-bench-java/project-sources/jenkinsci__workflow-multibranch-plugin_CVE-2022-25175_706.vd43c65dec013/.git/
+>> [CWE-Bench-Java/fetch_one] Fetching `https://github.com/jenkinsci/workflow-cps-global-lib-plugin` at commit `ff04fa68714d2cc277e8a87512461bdf3a39e186`...
+>> [CWE-Bench-Java/fetch_one] There is no patch; skipping patching the repository
+>> [CWE-Bench-Java/fetch_one] Fetching `https://github.com/eclipse-ee4j/glassfish` at commit `0159b68b362c7f4be78d1fa75aeaf2ec0b997f1d`...
+>> [CWE-Bench-Java/fetch_one] There is no patch; skipping patching the repository
+Initialized empty Git repository in D:/UIT/Lap_Trinh_An_Toan/Đồ Án/icse-26/data/cwe-bench-java/project-sources/apache__activemq_CVE-2014-3576_5.10.2/.git/
+>> [CWE-Bench-Java/fetch_one] skipping
+>> [CWE-Bench-Java/fetch_one] skipping
+Initialized empty Git repository in D:/UIT/Lap_Trinh_An_Toan/Đồ Án/icse-26/data/cwe-bench-java/project-sources/jenkinsci__perfecto-plugin_CVE-2020-2261_1.17/.git/
+>> [CWE-Bench-Java/fetch_one] Fetching `https://github.com/jenkinsci/workflow-multibranch-plugin` at commit `d43c65dec013812b084fecbb4a310d856eb6b89a`...
+>> [CWE-Bench-Java/fetch_one] There is no patch; skipping patching the repository
+Initialized empty Git repository in D:/UIT/Lap_Trinh_An_Toan/Đồ Án/icse-26/data/cwe-bench-java/project-sources/apache__nifi_CVE-2022-33140_1.16.2/.git/
+>> [CWE-Bench-Java/fetch_one] Fetching `https://github.com/jenkinsci/perfecto-plugin` at commit `adabcd9da98628e063bb91198e30ff39a34dc921`...
+>> [CWE-Bench-Java/fetch_one] There is no patch; skipping patching the repository
+>> [CWE-Bench-Java/fetch_one] skipping
+>> [CWE-Bench-Java/fetch_one] skipping
+>> [CWE-Bench-Java/fetch_one] skipping
+>> [CWE-Bench-Java/fetch_one] skipping
+Initialized empty Git repository in D:/UIT/Lap_Trinh_An_Toan/Đồ Án/icse-26/data/cwe-bench-java/project-sources/apache__jspwiki_CVE-2019-10076_2.11.0.M3/.git/
+>> [CWE-Bench-Java/fetch_one] Fetching `https://github.com/apache/activemq` at commit `f81d4784f3dda08a3b71b07d7946d39d0a7c6c12`...
+>> [CWE-Bench-Java/fetch_one] There is no patch; skipping patching the repository
+>> [CWE-Bench-Java/fetch_one] skipping
+>> [CWE-Bench-Java/fetch_one] skipping
+>> [CWE-Bench-Java/fetch_one] skipping
+Initialized empty Git repository in D:/UIT/Lap_Trinh_An_Toan/Đồ Án/icse-26/data/cwe-bench-java/project-sources/asf__cxf_CVE-2019-17573_3.2.11/.git/
+>> [CWE-Bench-Java/fetch_one] Fetching `https://github.com/apache/jspwiki` at commit `2ea7973c1c7fdf2771a9743dbc8ecb27c9bb162d`...
+>> [CWE-Bench-Java/fetch_one] There is no patch; skipping patching the repository
+>> [CWE-Bench-Java/fetch_one] skipping
+>> [CWE-Bench-Java/fetch_one] skipping
+Initialized empty Git repository in D:/UIT/Lap_Trinh_An_Toan/Đồ Án/icse-26/data/cwe-bench-java/project-sources/eclipse__hawkbit_CVE-2020-27219_0.3.0M6/.git/
+>> [CWE-Bench-Java/fetch_one] Fetching `https://github.com/eclipse/hawkbit` at commit `f3659f01425ad0162f92fa73357f8c507058bcb2`...
+>> [CWE-Bench-Java/fetch_one] There is no patch; skipping patching the repository
+Initialized empty Git repository in D:/UIT/Lap_Trinh_An_Toan/Đồ Án/icse-26/data/cwe-bench-java/project-sources/alibaba__nacos_CVE-2021-44667_2.0.3/.git/
+>> [CWE-Bench-Java/fetch_one] Fetching `https://github.com/apache/cxf` at commit `da2d27d97f9e9abd7d307e2224e5e0338b767ee2`...
+>> [CWE-Bench-Java/fetch_one] There is no patch; skipping patching the repository
+>> [CWE-Bench-Java/fetch_one] skipping
+Initialized empty Git repository in D:/UIT/Lap_Trinh_An_Toan/Đồ Án/icse-26/data/cwe-bench-java/project-sources/ESAPI__esapi-java-legacy_CVE-2022-24891_2.2.3.1/.git/
+>> [CWE-Bench-Java/fetch_one] Fetching `https://github.com/alibaba/nacos` at commit `5a4d433970be9b8402f57e65bffa497027f21e30`...
+>> [CWE-Bench-Java/fetch_one] There is no patch; skipping patching the repository
+>> [CWE-Bench-Java/fetch_one] skipping
+>> [CWE-Bench-Java/fetch_one] skipping
+Initialized empty Git repository in D:/UIT/Lap_Trinh_An_Toan/Đồ Án/icse-26/data/cwe-bench-java/project-sources/keycloak__keycloak_CVE-2014-3656_1.0.5.Final/.git/
+>> [CWE-Bench-Java/fetch_one] Fetching `https://github.com/keycloak/keycloak` at commit `3b071b83aa0444749eba851fdbe0f2ed47932410`...
+>> [CWE-Bench-Java/fetch_one] There is no patch; skipping patching the repository
+Initialized empty Git repository in D:/UIT/Lap_Trinh_An_Toan/Đồ Án/icse-26/data/cwe-bench-java/project-sources/asf__cxf_CVE-2016-6812_3.0.11/.git/
+>> [CWE-Bench-Java/fetch_one] Fetching `https://github.com/ESAPI/esapi-java-legacy` at commit `2e8694c6beb3bdbb2645b882eba72ce41bc63242`...
+>> [CWE-Bench-Java/fetch_one] There is no patch; skipping patching the repository
+Initialized empty Git repository in D:/UIT/Lap_Trinh_An_Toan/Đồ Án/icse-26/data/cwe-bench-java/project-sources/apache__sling-org-apache-sling-xss_CVE-2016-5394_1.0.8/.git/
+>> [CWE-Bench-Java/fetch_one] Fetching `https://github.com/apache/sling-org-apache-sling-xss` at commit `e23ca68878dd6504066015601b6b76e8fe19b752`...
+>> [CWE-Bench-Java/fetch_one] There is no patch; skipping patching the repository
+Initialized empty Git repository in D:/UIT/Lap_Trinh_An_Toan/Đồ Án/icse-26/data/cwe-bench-java/project-sources/DSpace__DSpace_CVE-2022-31192_5.10/.git/
+>> [CWE-Bench-Java/fetch_one] Fetching `https://github.com/apache/cxf` at commit `6c7df35913ce3fc6ec8f5dc6c6074b187f751aa6`...
+>> [CWE-Bench-Java/fetch_one] There is no patch; skipping patching the repository
+Initialized empty Git repository in D:/UIT/Lap_Trinh_An_Toan/Đồ Án/icse-26/data/cwe-bench-java/project-sources/keycloak__keycloak_CVE-2022-4137_20.0.4/.git/
+>> [CWE-Bench-Java/fetch_one] Fetching `https://github.com/DSpace/DSpace` at commit `eca7968be7d6b9f8f5f302c9fc09f8186ed4809e`...
+>> [CWE-Bench-Java/fetch_one] There is no patch; skipping patching the repository
+Initialized empty Git repository in D:/UIT/Lap_Trinh_An_Toan/Đồ Án/icse-26/data/cwe-bench-java/project-sources/keycloak__keycloak_CVE-2022-1274_20.0.4/.git/
+>> [CWE-Bench-Java/fetch_one] Fetching `https://github.com/keycloak/keycloak` at commit `0bc62ec46b305508ed0e0cb2aa44706ab9426385`...
+>> [CWE-Bench-Java/fetch_one] Applying patch `keycloak__keycloak_CVE-2022-4137_20.0.4.patch`...
+Initialized empty Git repository in D:/UIT/Lap_Trinh_An_Toan/Đồ Án/icse-26/data/cwe-bench-java/project-sources/xwiki__xwiki-commons_CVE-2023-29201_14.6/.git/
+>> [CWE-Bench-Java/fetch_one] Fetching `https://github.com/keycloak/keycloak` at commit `0bc62ec46b305508ed0e0cb2aa44706ab9426385`...
+>> [CWE-Bench-Java/fetch_one] Applying patch `keycloak__keycloak_CVE-2022-1274_20.0.4.patch`...
+>> [CWE-Bench-Java/fetch_one] skipping
+>> [CWE-Bench-Java/fetch_one] skipping
+>> [CWE-Bench-Java/fetch_one] skipping
+Initialized empty Git repository in D:/UIT/Lap_Trinh_An_Toan/Đồ Án/icse-26/data/cwe-bench-java/project-sources/apache__jspwiki_CVE-2022-46907_2.11.3/.git/
+>> [CWE-Bench-Java/fetch_one] Fetching `https://github.com/xwiki/xwiki-commons` at commit `1a52e374158eb78ff4b32aaa2b8e8c41e586877d`...
+>> [CWE-Bench-Java/fetch_one] There is no patch; skipping patching the repository
+Initialized empty Git repository in D:/UIT/Lap_Trinh_An_Toan/Đồ Án/icse-26/data/cwe-bench-java/project-sources/keycloak__keycloak_CVE-2022-4361_21.1.1/.git/
+>> [CWE-Bench-Java/fetch_one] Fetching `https://github.com/apache/jspwiki` at commit `515dff39c66c43318056fa76a20117662d2a0e8d`...
+>> [CWE-Bench-Java/fetch_one] There is no patch; skipping patching the repository
+Initialized empty Git repository in D:/UIT/Lap_Trinh_An_Toan/Đồ Án/icse-26/data/cwe-bench-java/project-sources/xwiki__xwiki-commons_CVE-2023-36471_14.10.5/.git/
+>> [CWE-Bench-Java/fetch_one] Fetching `https://github.com/apache/nifi` at commit `06f04958272dafc30ce357c4c4edcaf470050b52`...
+>> [CWE-Bench-Java/fetch_one] There is no patch; skipping patching the repository
+>> [CWE-Bench-Java/fetch_one] skipping
+Initialized empty Git repository in D:/UIT/Lap_Trinh_An_Toan/Đồ Án/icse-26/data/cwe-bench-java/project-sources/xwiki__xwiki-rendering_CVE-2023-37908_14.10.3/.git/
+>> [CWE-Bench-Java/fetch_one] Fetching `https://github.com/xwiki/xwiki-commons` at commit `8dfb9fcb4f456c70f82ea670ca0e2f3dee373ee4`...
+>> [CWE-Bench-Java/fetch_one] There is no patch; skipping patching the repository
+>> [CWE-Bench-Java/fetch_one] skipping
+Initialized empty Git repository in D:/UIT/Lap_Trinh_An_Toan/Đồ Án/icse-26/data/cwe-bench-java/project-sources/apache__activemq_CVE-2019-0222_5.15.8/.git/
+>> [CWE-Bench-Java/fetch_one] Fetching `https://github.com/xwiki/xwiki-rendering` at commit `0b0286c4caeab4cc1fdd617ec5bf0a91e6f46762`...
+>> [CWE-Bench-Java/fetch_one] There is no patch; skipping patching the repository
+>> [CWE-Bench-Java/fetch_one] skipping
+>> [CWE-Bench-Java/fetch_one] skipping
+Initialized empty Git repository in D:/UIT/Lap_Trinh_An_Toan/Đồ Án/icse-26/data/cwe-bench-java/project-sources/apache__activemq_CVE-2020-11998_5.15.12/.git/
+>> [CWE-Bench-Java/fetch_one] Fetching `https://github.com/keycloak/keycloak` at commit `0ca0a5fa4459d97c4d769fec15b4ba99c3824314`...
+>> [CWE-Bench-Java/fetch_one] Applying patch `keycloak__keycloak_CVE-2022-4361_21.1.1.patch`...
+Initialized empty Git repository in D:/UIT/Lap_Trinh_An_Toan/Đồ Án/icse-26/data/cwe-bench-java/project-sources/spring-projects__spring-framework_CVE-2022-22965_5.2.19.RELEASE/.git/
+>> [CWE-Bench-Java/fetch_one] Fetching `https://github.com/apache/activemq` at commit `bcad7e1f6a6dd078d87787a03b56560e995ef773`...
+>> [CWE-Bench-Java/fetch_one] There is no patch; skipping patching the repository
+>> [CWE-Bench-Java/fetch_one] skipping
+>> [CWE-Bench-Java/fetch_one] skipping
+Initialized empty Git repository in D:/UIT/Lap_Trinh_An_Toan/Đồ Án/icse-26/data/cwe-bench-java/project-sources/apache__incubator-dubbo_CVE-2021-30181_2.6.8/.git/
+>> [CWE-Bench-Java/fetch_one] Fetching `https://github.com/apache/activemq` at commit `cebbd7fdea0633e6a0cbbef427f9b753949fa531`...
+>> [CWE-Bench-Java/fetch_one] There is no patch; skipping patching the repository
+Initialized empty Git repository in D:/UIT/Lap_Trinh_An_Toan/Đồ Án/icse-26/data/cwe-bench-java/project-sources/spring-projects__spring-security_CVE-2011-2732_2.0.6.RELEASE/.git/
+>> [CWE-Bench-Java/fetch_one] Fetching `https://github.com/apache/dubbo` at commit `5a6a069986f3627f2d50720c50024df31a3dc38a`...
+>> [CWE-Bench-Java/fetch_one] There is no patch; skipping patching the repository
+>> [CWE-Bench-Java/fetch_one] skipping
+>> [CWE-Bench-Java/fetch_one] skipping
+>> [CWE-Bench-Java/fetch_one] skipping
+>> [CWE-Bench-Java/fetch_one] skipping
+>> [CWE-Bench-Java/fetch_one] skipping
+>> [CWE-Bench-Java/fetch_one] skipping
+Initialized empty Git repository in D:/UIT/Lap_Trinh_An_Toan/Đồ Án/icse-26/data/cwe-bench-java/project-sources/apache__rocketmq_CVE-2023-37582_4.9.6/.git/
+>> [CWE-Bench-Java/fetch_one] Fetching `https://github.com/spring-projects/spring-security` at commit `beb0ec4ba95265a7e3481b3eb8d87f3b922733ae`...
+>> [CWE-Bench-Java/fetch_one] There is no patch; skipping patching the repository
+Initialized empty Git repository in D:/UIT/Lap_Trinh_An_Toan/Đồ Án/icse-26/data/cwe-bench-java/project-sources/asf__nifi_CVE-2023-36542_1.22.0/.git/
+>> [CWE-Bench-Java/fetch_one] Fetching `https://github.com/apache/rocketmq` at commit `db4ba459bec9392ac37647ff1a4d24d30466814d`...
+>> [CWE-Bench-Java/fetch_one] There is no patch; skipping patching the repository
+>> [CWE-Bench-Java/fetch_one] skipping
+>> [CWE-Bench-Java/fetch_one] skipping
+>> [CWE-Bench-Java/fetch_one] skipping
+>> [CWE-Bench-Java/fetch_one] Fetching `https://github.com/spring-projects/spring-framework` at commit `925b07826067d57a8a057837a1b5973cb6fad186`...
+>> [CWE-Bench-Java/fetch_one] There is no patch; skipping patching the repository
+>> [CWE-Bench-Java/fetch_one] Fetching `https://github.com/apache/nifi` at commit `71e3ea9f2c58d0cf2ce6824c388f2bd3e917dfc8`...
+>> [CWE-Bench-Java/fetch_one] There is no patch; skipping patching the repository
+>> [CWE-Bench-Java/fetch_one] Fetching `https://github.com/aws/aws-sdk-java` at commit `5555d847a882d4c3094b00ac7cec21a16cf01a3e`...
+>> [CWE-Bench-Java/fetch_one] There is no patch; skipping patching the repository
+====== Fetching and Building Repositories ======
+== Processing DSpace__DSpace_CVE-2016-10726_4.4 ==
+== Processing perwendel__spark_CVE-2018-9159_2.7.1 ==
+== Processing perwendel__spark_CVE-2016-9177_2.5.1 ==
+== Processing wildfly__wildfly_CVE-2018-1047_11.0.0.Final ==
+== Done fetching DSpace__DSpace_CVE-2016-10726_4.4 ==
+== Processing vert-x3__vertx-web_CVE-2018-12542_3.5.3.CR1 ==
+== Done fetching perwendel__spark_CVE-2016-9177_2.5.1 ==
+== Processing apache__camel_CVE-2018-8041_2.20.3 ==
+== Done fetching wildfly__wildfly_CVE-2018-1047_11.0.0.Final ==
+== Processing dromara__hutool_CVE-2018-17297_4.1.11 ==
+== Done fetching perwendel__spark_CVE-2018-9159_2.7.1 ==
+== Processing apache__tika_CVE-2018-11762_1.18 ==
+== Done fetching dromara__hutool_CVE-2018-17297_4.1.11 ==
+== Processing square__retrofit_CVE-2018-1000850_2.4.0 ==
+== Done fetching apache__tika_CVE-2018-11762_1.18 ==
+== Processing apache__jspwiki_CVE-2019-0225_2.11.0.M2 ==
+== Done fetching square__retrofit_CVE-2018-1000850_2.4.0 ==
+== Processing apache__camel_CVE-2019-0194_2.21.4 ==
+== Done fetching apache__jspwiki_CVE-2019-0225_2.11.0.M2 ==
+== Processing asf__tapestry-5_CVE-2019-0207_5.4.4 ==
+== Done fetching apache__camel_CVE-2019-0194_2.21.4 ==
+== Processing spring-cloud__spring-cloud-config_CVE-2020-5410_2.1.8.RELEASE ==
+== Done fetching asf__tapestry-5_CVE-2019-0207_5.4.4 ==
+== Processing spring-cloud__spring-cloud-config_CVE-2020-5405_2.1.6.RELEASE ==
+== Done fetching vert-x3__vertx-web_CVE-2018-12542_3.5.3.CR1 ==
+== Processing apache__rocketmq_CVE-2019-17572_4.6.0 ==
+== Done fetching apache__rocketmq_CVE-2019-17572_4.6.0 ==
+== Processing joniles__mpxj_CVE-2020-35460_8.3.4 ==
+== Done fetching joniles__mpxj_CVE-2020-35460_8.3.4 ==
+== Processing apache__flink_CVE-2020-17519_1.11.2 ==
+== Done fetching spring-cloud__spring-cloud-config_CVE-2020-5405_2.1.6.RELEASE ==
+== Processing kubernetes-client__java_CVE-2020-8570_client-java-parent-9.0.1 ==
+== Done fetching apache__flink_CVE-2020-17519_1.11.2 ==
+== Processing asf__commons-io_CVE-2021-29425_2.6 ==
+== Done fetching kubernetes-client__java_CVE-2020-8570_client-java-parent-9.0.1 ==
+== Processing asf__karaf_CVE-2022-22932_4.3.5 ==
+== Done fetching spring-cloud__spring-cloud-config_CVE-2020-5410_2.1.8.RELEASE ==
+== Processing asf__james-project_CVE-2022-22931_3.6.0 ==
+== Done fetching asf__commons-io_CVE-2021-29425_2.6 ==
+== Processing vert-x3__vertx-web_CVE-2019-17640_3.9.3 ==
+== Done fetching asf__karaf_CVE-2022-22932_4.3.5 ==
+== Processing ESAPI__esapi-java-legacy_CVE-2022-23457_2.2.3.1 ==
+== Done fetching ESAPI__esapi-java-legacy_CVE-2022-23457_2.2.3.1 ==
+== Processing xwiki__xwiki-commons_CVE-2022-24897_12.6.6 ==
+== Done fetching vert-x3__vertx-web_CVE-2019-17640_3.9.3 ==
+== Processing srikanth-lingala__zip4j_CVE-2018-1002202_1.3.2 ==
+== Done fetching srikanth-lingala__zip4j_CVE-2018-1002202_1.3.2 ==
+== Processing alibaba__one-java-agent_CVE-2022-25842_0.0.1 ==
+== Done fetching alibaba__one-java-agent_CVE-2022-25842_0.0.1 ==
+== Processing apache__myfaces_CVE-2011-4367_2.0.11 ==
+== Done fetching xwiki__xwiki-commons_CVE-2022-24897_12.6.6 ==
+== Processing undertow-io__undertow_CVE-2014-7816_1.0.16.Final ==
+== Done fetching undertow-io__undertow_CVE-2014-7816_1.0.16.Final ==
+== Processing jeremylong__DependencyCheck_CVE-2018-12036_3.1.2 ==
+== Done fetching apache__myfaces_CVE-2011-4367_2.0.11 ==
+== Processing codehaus-plexus__plexus-archiver_CVE-2018-1002200_3.5 ==
+== Done fetching apache__camel_CVE-2018-8041_2.20.3 ==
+== Processing zeroturnaround__zt-zip_CVE-2018-1002201_1.12 ==
+== Done fetching codehaus-plexus__plexus-archiver_CVE-2018-1002200_3.5 ==
+== Processing whitesource__curekit_CVE-2022-23082_1.1.3 ==
+== Done fetching zeroturnaround__zt-zip_CVE-2018-1002201_1.12 ==
+== Processing aws__aws-sdk-java_CVE-2022-31159_1.12.260 ==
+== Done fetching whitesource__curekit_CVE-2022-23082_1.1.3 ==
+== Processing jlangch__venice_CVE-2022-36007_1.10.16 ==
+== Done fetching jlangch__venice_CVE-2022-36007_1.10.16 ==
+== Processing DSpace__DSpace_CVE-2022-31195_5.10 ==
+== Done fetching DSpace__DSpace_CVE-2022-31195_5.10 ==
+== Processing payara__Payara_CVE-2022-37422_5.2022.2 ==
+== Done fetching payara__Payara_CVE-2022-37422_5.2022.2 ==
+== Processing DSpace__DSpace_CVE-2022-31194_5.10 ==
+== Done fetching DSpace__DSpace_CVE-2022-31194_5.10 ==
+== Processing diffplug__goomph_CVE-2022-26049_3.37.1 ==
+== Done fetching diffplug__goomph_CVE-2022-26049_3.37.1 ==
+== Processing apache__dolphinscheduler_CVE-2022-26884_2.0.5 ==
+== Done fetching apache__dolphinscheduler_CVE-2022-26884_2.0.5 ==
+== Processing apache__dolphinscheduler_CVE-2022-34662_2.0.9 ==
+== Done fetching jeremylong__DependencyCheck_CVE-2018-12036_3.1.2 ==
+== Processing testng-team__testng_CVE-2022-4065_7.5 ==
+== Done fetching apache__dolphinscheduler_CVE-2022-34662_2.0.9 ==
+== Processing apache__uima-uimaj_CVE-2022-32287_3.3.0 ==
+== Done fetching apache__uima-uimaj_CVE-2022-32287_3.3.0 ==
+== Processing keycloak__keycloak_CVE-2022-3782_20.0.1 ==
+== Done fetching keycloak__keycloak_CVE-2022-3782_20.0.1 ==
+== Processing eclipse-ee4j__glassfish_CVE-2022-2712_6.2.5 ==
+== Done fetching testng-team__testng_CVE-2022-4065_7.5 ==
+== Processing hapifhir__org.hl7.fhir.core_CVE-2023-24057_5.6.91 ==
+== Done fetching hapifhir__org.hl7.fhir.core_CVE-2023-24057_5.6.91 ==
+== Processing hapifhir__org.hl7.fhir.core_CVE-2023-28465_5.6.105 ==
+== Done fetching hapifhir__org.hl7.fhir.core_CVE-2023-28465_5.6.105 ==
+== Processing Graylog2__graylog2-server_CVE-2023-41044_5.1.2 ==
+== Done fetching Graylog2__graylog2-server_CVE-2023-41044_5.1.2 ==
+== Processing apache__mina-sshd_CVE-2023-35887_2.9.2 ==
+== Done fetching apache__mina-sshd_CVE-2023-35887_2.9.2 ==
+== Processing apache__shiro_CVE-2023-34478_1.11.0 ==
+== Done fetching apache__shiro_CVE-2023-34478_1.11.0 ==
+== Processing codehaus-plexus__plexus-archiver_CVE-2023-37460_4.7.1 ==
+== Done fetching codehaus-plexus__plexus-archiver_CVE-2023-37460_4.7.1 ==
+== Processing codehaus-plexus__plexus-utils_CVE-2022-4244_3.0.23 ==
+== Done fetching codehaus-plexus__plexus-utils_CVE-2022-4244_3.0.23 ==
+== Processing yamcs__yamcs_CVE-2023-45278_5.8.6 ==
+== Done fetching asf__james-project_CVE-2022-22931_3.6.0 ==
+== Processing yamcs__yamcs_CVE-2023-45277_5.8.6 ==
+== Done fetching yamcs__yamcs_CVE-2023-45278_5.8.6 ==
+== Processing apache__shiro_CVE-2023-46749_1.12.0 ==
+== Done fetching apache__shiro_CVE-2023-46749_1.12.0 ==
+== Processing apache__sling-org-apache-sling-servlets-resolver_CVE-2024-23673_2.10.0 ==
+== Done fetching apache__sling-org-apache-sling-servlets-resolver_CVE-2024-23673_2.10.0 ==
+== Processing x-stream__xstream_CVE-2013-7285_1.4.6 ==
+== Done fetching yamcs__yamcs_CVE-2023-45277_5.8.6 ==
+== Processing x-stream__xstream_CVE-2020-26217_1.4.14-java7 ==
+== Done fetching x-stream__xstream_CVE-2020-26217_1.4.14-java7 ==
+== Processing x-stream__xstream_CVE-2021-21345_1.4.15 ==
+== Done fetching x-stream__xstream_CVE-2021-21345_1.4.15 ==
+== Processing jenkinsci__docker-commons-plugin_CVE-2022-20617_1.17 ==
+== Done fetching x-stream__xstream_CVE-2013-7285_1.4.6 ==
+== Processing jenkinsci__workflow-cps-plugin_CVE-2022-25173_2646.v6ed3b5b01ff1 ==
+== Done fetching jenkinsci__workflow-cps-plugin_CVE-2022-25173_2646.v6ed3b5b01ff1 ==
+== Processing jenkinsci__workflow-cps-global-lib-plugin_CVE-2022-25174_544.vff04fa68714d ==
+== Done fetching jenkinsci__docker-commons-plugin_CVE-2022-20617_1.17 ==
+== Processing jenkinsci__workflow-multibranch-plugin_CVE-2022-25175_706.vd43c65dec013 ==
+== Done fetching jenkinsci__workflow-cps-global-lib-plugin_CVE-2022-25174_544.vff04fa68714d ==
+== Processing apache__activemq_CVE-2014-3576_5.10.2 ==
+== Done fetching eclipse-ee4j__glassfish_CVE-2022-2712_6.2.5 ==
+== Processing codehaus-plexus__plexus-utils_CVE-2017-1000487_3.0.15 ==
+== Done fetching codehaus-plexus__plexus-utils_CVE-2017-1000487_3.0.15 ==
+== Processing jenkinsci__git-client-plugin_CVE-2019-10392_2.8.4 ==
+== Done fetching jenkinsci__git-client-plugin_CVE-2019-10392_2.8.4 ==
+== Processing jenkinsci__perfecto-plugin_CVE-2020-2261_1.17 ==
+== Done fetching jenkinsci__workflow-multibranch-plugin_CVE-2022-25175_706.vd43c65dec013 ==
+== Processing apache__nifi_CVE-2022-33140_1.16.2 ==
+== Done fetching jenkinsci__perfecto-plugin_CVE-2020-2261_1.17 ==
+== Processing jenkinsci__script-security-plugin_CVE-2023-24422_1228.vd93135a_2fb_25 ==
+== Done fetching jenkinsci__script-security-plugin_CVE-2023-24422_1228.vd93135a_2fb_25 ==
+== Processing nahsra__antisamy_CVE-2016-10006_1.5.3 ==
+== Done fetching nahsra__antisamy_CVE-2016-10006_1.5.3 ==
+== Processing nahsra__antisamy_CVE-2017-14735_1.5.6 ==
+== Done fetching nahsra__antisamy_CVE-2017-14735_1.5.6 ==
+== Processing apache__jspwiki_CVE-2019-10077_2.11.0.M3 ==
+== Done fetching apache__jspwiki_CVE-2019-10077_2.11.0.M3 ==
+== Processing apache__jspwiki_CVE-2019-10076_2.11.0.M3 ==
+== Done fetching apache__activemq_CVE-2014-3576_5.10.2 ==
+== Processing apache__jspwiki_CVE-2019-10078_2.11.0.M3 ==
+== Done fetching apache__jspwiki_CVE-2019-10078_2.11.0.M3 ==
+== Processing apache__jspwiki_CVE-2019-10089_2.11.0.M4 ==
+== Done fetching apache__jspwiki_CVE-2019-10089_2.11.0.M4 ==
+== Processing hibernate__hibernate-validator_CVE-2019-10219_6.0.17.Final ==
+== Done fetching hibernate__hibernate-validator_CVE-2019-10219_6.0.17.Final ==
+== Processing asf__cxf_CVE-2019-17573_3.2.11 ==
+== Done fetching apache__jspwiki_CVE-2019-10076_2.11.0.M3 ==
+== Processing xuxueli__xxl-job_CVE-2020-29204_2.2.0 ==
+== Done fetching xuxueli__xxl-job_CVE-2020-29204_2.2.0 ==
+== Processing OWASP__json-sanitizer_CVE-2020-13973_1.2.0 ==
+== Done fetching OWASP__json-sanitizer_CVE-2020-13973_1.2.0 ==
+== Processing eclipse__hawkbit_CVE-2020-27219_0.3.0M6 ==
+== Done fetching eclipse__hawkbit_CVE-2020-27219_0.3.0M6 ==
+== Processing alibaba__nacos_CVE-2021-44667_2.0.3 ==
+== Done fetching asf__cxf_CVE-2019-17573_3.2.11 ==
+== Processing nahsra__antisamy_CVE-2022-28367_1.6.5 ==
+== Done fetching nahsra__antisamy_CVE-2022-28367_1.6.5 ==
+== Processing ESAPI__esapi-java-legacy_CVE-2022-24891_2.2.3.1 ==
+== Done fetching alibaba__nacos_CVE-2021-44667_2.0.3 ==
+== Processing nahsra__antisamy_CVE-2022-29577_1.6.6.1 ==
+== Done fetching nahsra__antisamy_CVE-2022-29577_1.6.6.1 ==
+== Processing rhuss__jolokia_CVE-2018-1000129_1.4.0 ==
+== Done fetching rhuss__jolokia_CVE-2018-1000129_1.4.0 ==
+== Processing keycloak__keycloak_CVE-2014-3656_1.0.5.Final ==
+== Done fetching keycloak__keycloak_CVE-2014-3656_1.0.5.Final ==
+== Processing asf__cxf_CVE-2016-6812_3.0.11 ==
+== Done fetching ESAPI__esapi-java-legacy_CVE-2022-24891_2.2.3.1 ==
+== Processing apache__sling-org-apache-sling-xss_CVE-2016-5394_1.0.8 ==
+== Done fetching apache__sling-org-apache-sling-xss_CVE-2016-5394_1.0.8 ==
+== Processing DSpace__DSpace_CVE-2022-31192_5.10 ==
+== Done fetching asf__cxf_CVE-2016-6812_3.0.11 ==
+== Processing keycloak__keycloak_CVE-2022-4137_20.0.4 ==
+== Done fetching DSpace__DSpace_CVE-2022-31192_5.10 ==
+== Processing keycloak__keycloak_CVE-2022-1274_20.0.4 ==
+== Processing xwiki__xwiki-commons_CVE-2023-29201_14.6 ==
+== Processing xwiki__xwiki-commons_CVE-2023-29528_14.9-rc-1 ==
+== Done fetching xwiki__xwiki-commons_CVE-2023-29528_14.9-rc-1 ==
+== Processing xwiki__xwiki-rendering_CVE-2023-32070_14.6 ==
+== Done fetching xwiki__xwiki-rendering_CVE-2023-32070_14.6 ==
+== Processing xwiki__xwiki-commons_CVE-2023-31126_14.10.3 ==
+== Done fetching xwiki__xwiki-commons_CVE-2023-31126_14.10.3 ==
+== Processing apache__jspwiki_CVE-2022-46907_2.11.3 ==
+== Done fetching xwiki__xwiki-commons_CVE-2023-29201_14.6 ==
+== Processing keycloak__keycloak_CVE-2022-4361_21.1.1 ==
+== Done fetching apache__jspwiki_CVE-2022-46907_2.11.3 ==
+== Processing xwiki__xwiki-commons_CVE-2023-36471_14.10.5 ==
+== Done fetching apache__nifi_CVE-2022-33140_1.16.2 ==
+== Processing jstachio__jstachio_CVE-2023-33962_1.0.0 ==
+== Done fetching jstachio__jstachio_CVE-2023-33962_1.0.0 ==
+== Processing xwiki__xwiki-rendering_CVE-2023-37908_14.10.3 ==
+== Done fetching xwiki__xwiki-commons_CVE-2023-36471_14.10.5 ==
+== Processing SpringSource__spring-security-oauth_CVE-2018-1260_2.3.2.RELEASE ==
+== Done fetching SpringSource__spring-security-oauth_CVE-2018-1260_2.3.2.RELEASE ==
+== Processing apache__activemq_CVE-2019-0222_5.15.8 ==
+== Done fetching xwiki__xwiki-rendering_CVE-2023-37908_14.10.3 ==
+== Processing jmrozanec__cron-utils_CVE-2021-41269_9.1.5 ==
+== Done fetching jmrozanec__cron-utils_CVE-2021-41269_9.1.5 ==
+== Processing apache__struts_CVE-2020-17530_2.5.25 ==
+== Done fetching apache__struts_CVE-2020-17530_2.5.25 ==
+== Processing apache__activemq_CVE-2020-11998_5.15.12 ==
+== Processing spring-projects__spring-framework_CVE-2022-22965_5.2.19.RELEASE ==
+== Done fetching apache__activemq_CVE-2019-0222_5.15.8 ==
+== Processing spring-cloud__spring-cloud-gateway_CVE-2022-22947_3.0.6 ==
+== Done fetching spring-cloud__spring-cloud-gateway_CVE-2022-22947_3.0.6 ==
+== Processing apache__dubbo_CVE-2021-30180_2.7.9 ==
+== Done fetching apache__dubbo_CVE-2021-30180_2.7.9 ==
+== Processing apache__incubator-dubbo_CVE-2021-30181_2.6.8 ==
+== Done fetching apache__activemq_CVE-2020-11998_5.15.12 ==
+== Processing spring-projects__spring-security_CVE-2011-2732_2.0.6.RELEASE ==
+== Done fetching apache__incubator-dubbo_CVE-2021-30181_2.6.8 ==
+== Processing fabric8io__kubernetes-client_CVE-2021-4178_5.0.2 ==
+== Done fetching fabric8io__kubernetes-client_CVE-2021-4178_5.0.2 ==
+== Processing asf__commons-text_CVE-2022-42889_1.9 ==
+== Done fetching asf__commons-text_CVE-2022-42889_1.9 ==
+== Processing ff4j__ff4j_CVE-2022-44262_1.8.13 ==
+== Done fetching ff4j__ff4j_CVE-2022-44262_1.8.13 ==
+== Processing codecentric__spring-boot-admin_CVE-2022-46166_2.6.9 ==
+== Done fetching codecentric__spring-boot-admin_CVE-2022-46166_2.6.9 ==
+== Processing xerial__sqlite-jdbc_CVE-2023-32697_3.41.2.1 ==
+== Done fetching xerial__sqlite-jdbc_CVE-2023-32697_3.41.2.1 ==
+== Processing asf__nifi_CVE-2023-34468_1.21.0 ==
+== Done fetching asf__nifi_CVE-2023-34468_1.21.0 ==
+== Processing apache__rocketmq_CVE-2023-37582_4.9.6 ==
+== Done fetching spring-projects__spring-security_CVE-2011-2732_2.0.6.RELEASE ==
+== Processing asf__nifi_CVE-2023-36542_1.22.0 ==
+== Done fetching apache__rocketmq_CVE-2023-37582_4.9.6 ==
+== Processing apache__rocketmq_CVE-2023-33246_5.1.0 ==
+== Done fetching apache__rocketmq_CVE-2023-33246_5.1.0 ==
+== Processing apache__dolphinscheduler_CVE-2023-51770_3.2.0 ==
+== Done fetching apache__dolphinscheduler_CVE-2023-51770_3.2.0 ==
+== Processing apache__dolphinscheduler_CVE-2023-49109_3.2.0 ==
+== Done fetching apache__dolphinscheduler_CVE-2023-49109_3.2.0 ==
+== Done fetching spring-projects__spring-framework_CVE-2022-22965_5.2.19.RELEASE ==
+== Done fetching asf__nifi_CVE-2023-36542_1.22.0 ==
+== Done fetching aws__aws-sdk-java_CVE-2022-31159_1.12.260 ==

@@ -1,0 +1,7 @@
+FROM maven:3.9.6-eclipse-temurin-17
+
+WORKDIR /project
+COPY . /project
+
+# Do not modify anything above this line
+CMD ["mvn", "test", "-Dtest=PathTraversalPoVTest"]

@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FaultLine Update Console</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>FaultLine Update Console</h1>
+      <p>Coverage-Guided Multi-Candidate workflow: candidate scoring, PoV contract, test generation, Docker validation.</p>
+    </div>
+    <div class="status-pill" id="serverStatus">Ready</div>
+  </header>
+
+  <main class="layout">
+    <section class="control-panel" aria-label="Run controls">
+      <div class="panel-block">
+        <label class="label">Update mode</label>
+        <div class="segmented four" id="variantGroup">
+          <button class="segment" data-variant="full" type="button">Full</button>
+          <button class="segment" data-variant="no-flow" type="button">No Flow</button>
+          <button class="segment" data-variant="no-branch" type="button">No Branch</button>
+          <button class="segment active" data-variant="no-flow-no-branch" type="button">Contract</button>
+        </div>
+        <p class="hint" id="variantHint">Use multi-candidate contract directly for test generation.</p>
+      </div>
+
+      <div class="panel-grid">
+        <div>
+          <label class="label" for="datasetSelect">Dataset</label>
+          <select id="datasetSelect">
+            <option value="demo-java">demo-java</option>
+            <option value="cwe-bench-java">cwe-bench-java</option>
+            <option value="primevul">primevul</option>
+          </select>
+        </div>
+        <div>
+          <label class="label" for="caseSearch">Find case</label>
+          <input id="caseSearch" type="search" placeholder="CVE, project, CWE">
+        </div>
+      </div>
+
+      <div class="panel-block">
+        <label class="label" for="caseSelect">Case</label>
+        <select id="caseSelect"></select>
+        <div class="case-meta" id="caseMeta"></div>
+      </div>
+
+      <div class="panel-grid">
+        <div>
+          <label class="label" for="modelInput">Model</label>
+          <input id="modelInput" type="text" value="demo-replay" list="modelOptions">
+          <datalist id="modelOptions">
+            <option value="demo-replay"></option>
+            <option value="freemodel-openai"></option>
+            <option value="claude37"></option>
+            <option value="gpt4o"></option>
+            <option value="gpt4o-mini"></option>
+            <option value="gpt4"></option>
+          </datalist>
+          <p class="hint" id="modelHint">demo-replay only works for demo-java.</p>
+        </div>
+        <div>
+          <label class="label" for="budgetInput">Budget</label>
+          <input id="budgetInput" type="number" min="0" step="0.5" value="2">
+        </div>
+      </div>
+
+      <div class="panel-grid">
+        <div>
+          <label class="label" for="timeoutInput">Timeout seconds</label>
+          <input id="timeoutInput" type="number" min="60" step="60" value="900">
+        </div>
+        <div>
+          <label class="label" for="topKInput">Top-K candidates</label>
+          <input id="topKInput" type="number" min="1" max="8" step="1" value="3">
+        </div>
+      </div>
+
+      <div class="panel-block option-list">
+        <label class="checkbox-row">
+          <input id="usePatchInput" type="checkbox">
+          <span>Let LLM see patch if available</span>
+        </label>
+        <label class="checkbox-row">
+          <input id="requireCoverageInput" type="checkbox">
+          <span>Require coverage target during repair</span>
+        </label>
+      </div>
+
+      <div class="button-row">
+        <button class="primary" id="liveButton" type="button">Run update live</button>
+        <button id="replayButton" type="button">Replay update</button>
+        <button id="coverageButton" type="button">Paper coverage trace</button>
+        <button class="danger" id="stopButton" type="button" disabled>Stop</button>
+      </div>
+
+      <div class="paper-layers">
+        <h2>Update evidence</h2>
+        <ol>
+          <li><span>Candidate discovery</span><small>project index, top-k paths, static score</small></li>
+          <li><span>PoV contract</span><small>source, sink, payload, oracle, coverage target</small></li>
+          <li><span>Reasoning</span><small>FLOW, SEQUENCE, CONDITIONS</small></li>
+          <li><span>Generated PoV</span><small>unit test and Docker command</small></li>
+          <li><span>Validation</span><small>compile/oracle/coverage feedback</small></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="workspace">
+      <div class="evidence-strip update-strip">
+        <article>
+          <strong>CANDIDATES</strong>
+          <span id="candidateStatus">waiting</span>
+        </article>
+        <article>
+          <strong>CONTRACT</strong>
+          <span id="contractStatus">waiting</span>
+        </article>
+        <article>
+          <strong>FLOW</strong>
+          <span id="flowStatus">waiting</span>
+        </article>
+        <article>
+          <strong>BRANCH</strong>
+          <span id="branchStatus">waiting</span>
+        </article>
+        <article>
+          <strong>TEST</strong>
+          <span id="testStatus">waiting</span>
+        </article>
+        <article>
+          <strong>VALIDATION</strong>
+          <span id="validationStatus">waiting</span>
+        </article>
+      </div>
+
+      <div class="terminal-toolbar">
+        <div>
+          <h2>Live Output</h2>
+          <p id="commandPreview">Choose a case, then run the update workflow.</p>
+        </div>
+        <div class="toolbar-actions">
+          <button id="refreshContractButton" type="button">Contract</button>
+          <button id="clearButton" type="button">Clear</button>
+          <button id="copyButton" type="button">Copy</button>
+        </div>
+      </div>
+
+      <pre id="terminal" class="terminal" aria-live="polite"></pre>
+
+      <section class="report-grid update-report-grid">
+        <div class="report-pane">
+          <h2>Selected PoV Contract</h2>
+          <p class="pane-subtitle" id="contractPath">No contract loaded yet.</p>
+          <pre id="contractPane" class="contract-pane"></pre>
+        </div>
+        <div class="report-pane">
+          <h2>Run Summary</h2>
+          <div id="paperSummary" class="metric-list"></div>
+          <h2 class="secondary-title">Ablation Baseline</h2>
+          <div id="ablationSummary" class="metric-list"></div>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

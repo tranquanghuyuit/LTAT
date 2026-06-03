@@ -1,0 +1,3 @@
+method,runs,success,build failed,test passed on vulnerable,no coverage hit,llm/api failed,timeout,test generation failed,validation incorrect,incomplete
+FaultLine Original,4,1,0,0,0,0,0,3,0,0
+FaultLine Update,7,2,0,0,0,1,0,4,0,0

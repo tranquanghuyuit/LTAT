@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>FaultLine Ablation Dashboard</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #f6f8fb; color: #17202a; }
+    header { background: #fff; border-bottom: 1px solid #dbe3ec; padding: 26px 34px; }
+    main { padding: 24px 34px 46px; }
+    h1 { margin: 0 0 8px; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 14px; margin-top: 18px; }
+    .card, section { background: #fff; border: 1px solid #dbe3ec; border-radius: 8px; padding: 16px; }
+    .label { color: #53606f; font-size: 13px; }
+    .value { font-size: 30px; font-weight: 700; margin: 4px 0; }
+    section { margin: 18px 0; }
+    img { max-width: 100%; height: auto; display: block; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    th, td { border-bottom: 1px solid #e4eaf1; padding: 8px 10px; text-align: left; vertical-align: top; }
+    th { background: #eef2f7; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>FaultLine Ablation Dashboard</h1>
+    <p>Generated from <code>experiments/ablation/results/ablation_manifest.jsonl</code>.</p>
+    <div class="cards"><div class="card"><div class="label">Full FaultLine</div><div class="value">1/1</div><div>100.0% success</div></div><div class="card"><div class="label">No Flow</div><div class="value">1/1</div><div>100.0% success</div></div><div class="card"><div class="label">No Branch</div><div class="value">1/1</div><div>100.0% success</div></div><div class="card"><div class="label">No Flow + No Branch</div><div class="value">0/1</div><div>0.0% success</div></div></div>
+  </header>
+  <main>
+    <section><h2>Success by Variant</h2><img src="success_by_variant.svg" alt="Success by Variant"></section>
+    <section><h2>Time by Variant</h2><img src="time_by_variant.svg" alt="Time by Variant"></section>
+    <section><h2>Cost by Variant</h2><img src="cost_by_variant.svg" alt="Cost by Variant"></section>
+    <section>
+      <h2>Runs</h2>
+      <table>
+        <thead><tr><th>variant</th><th>dataset</th><th>project</th><th>status</th><th>validation</th><th>wall_seconds</th><th>log_dir</th></tr></thead>
+        <tbody><tr><td>Full FaultLine</td><td>demo-java</td><td>demo-path-traversal</td><td>success</td><td>success</td><td>55.777</td><td>logs\demo-path-traversal_20260531_162022</td></tr><tr><td>No Branch</td><td>demo-java</td><td>demo-path-traversal</td><td>success</td><td>success</td><td>56.38</td><td>logs\demo-path-traversal_20260531_162215</td></tr><tr><td>No Flow</td><td>demo-java</td><td>demo-path-traversal</td><td>success</td><td>success</td><td>57.384</td><td>logs\demo-path-traversal_20260531_162117</td></tr><tr><td>No Flow + No Branch</td><td>demo-java</td><td>demo-path-traversal</td><td>failed</td><td>incorrect</td><td>1026.469</td><td>logs\demo-path-traversal_20260601_120304</td></tr></tbody>
+      </table>
+    </section>
+  </main>
+</body>
+</html>

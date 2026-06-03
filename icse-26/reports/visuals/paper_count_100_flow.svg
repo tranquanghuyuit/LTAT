@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="535" viewBox="0 0 980 535">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="360" y="39" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#222222">Local FaultLine flow - cwe-bench-java</text>
+<path d="M60,125 C140,125 140,100 220,100" fill="none" stroke="#a8d7e6" stroke-width="14.1" stroke-linecap="round" opacity="0.95"/>
+<path d="M60,125 C140,125 140,185 220,185" fill="none" stroke="#d1d1d1" stroke-width="61.9" stroke-linecap="round" opacity="0.95"/>
+<path d="M220,100 C300,100 310,91 390,91" fill="none" stroke="#a8d7e6" stroke-width="7.6" stroke-linecap="round" opacity="0.95"/>
+<path d="M220,100 C300,100 310,169 390,169" fill="none" stroke="#d1d1d1" stroke-width="6.5" stroke-linecap="round" opacity="0.95"/>
+<path d="M390,91 C470,91 480,81 560,81" fill="none" stroke="#a8d7e6" stroke-width="7.6" stroke-linecap="round" opacity="0.95"/>
+<path d="M390,91 C470,91 480,141 560,141" fill="none" stroke="#d1d1d1" stroke-width="2.0" stroke-linecap="round" opacity="0.95"/>
+<path d="M560,81 C640,81 650,67 730,67" fill="none" stroke="#7ee483" stroke-width="2.2" stroke-linecap="round" opacity="0.95"/>
+<path d="M560,81 C640,81 650,119 730,119" fill="none" stroke="#d1d1d1" stroke-width="5.4" stroke-linecap="round" opacity="0.95"/>
+<rect x="52" y="87.0" width="16" height="76.0" fill="#d7d7d7" stroke="#777" stroke-width="0.7"/>
+<rect x="212" y="91.0" width="16" height="18" fill="#d7d7d7" stroke="#777" stroke-width="0.7"/>
+<rect x="382" y="82.0" width="16" height="18" fill="#d7d7d7" stroke="#777" stroke-width="0.7"/>
+<rect x="552" y="72.0" width="16" height="18" fill="#d7d7d7" stroke="#777" stroke-width="0.7"/>
+<rect x="248" y="154.05714285714285" width="16" height="61.88571428571428" fill="#ef7777" stroke="#777" stroke-width="0.7"/>
+<text x="302" y="185" font-family="Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#222222">Build failed</text>
+<text x="398" y="189" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#e70d23">X</text>
+<rect x="418" y="163.0" width="16" height="12" fill="#ef7777" stroke="#777" stroke-width="0.7"/>
+<text x="472" y="169" font-family="Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#222222">Didn&#x27;t reach</text>
+<text x="472" y="186" font-family="Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#222222">vulnerable functions</text>
+<text x="568" y="173" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#e70d23">X</text>
+<text x="642" y="141" font-family="Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#222222">Test passed</text>
+<text x="642" y="158" font-family="Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#222222">in vulnerable state</text>
+<text x="738" y="145" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#e70d23">X</text>
+<rect x="758" y="61.0" width="16" height="12" fill="#008c13" stroke="#777" stroke-width="0.7"/>
+<text x="812" y="67" font-family="Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#222222">Succeeded</text>
+<text x="908" y="71" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#008c13">OK</text>
+<rect x="758" y="113.0" width="16" height="12" fill="#ef7777" stroke="#777" stroke-width="0.7"/>
+<text x="812" y="119" font-family="Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#222222">Failed</text>
+<text x="812" y="136" font-family="Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#222222">inspection</text>
+<text x="908" y="123" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#e70d23">X</text>
+<text x="26" y="130" font-family="Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#222222">70</text>
+<text x="140.0" y="105" font-family="Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#222222">13</text>
+<text x="172" y="190" font-family="Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#222222">57</text>
+<text x="305.0" y="96" font-family="Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#222222">7</text>
+<text x="305.0" y="174" font-family="Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#222222">6</text>
+<text x="475.0" y="86" font-family="Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#222222">7</text>
+<text x="645.0" y="72" font-family="Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#222222">2</text>
+<text x="645.0" y="124" font-family="Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#222222">5</text>
+<text x="360" y="289" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="middle" fill="#222222">Local FaultLine flow - primevul</text>
+<path d="M60,375 C140,375 140,350 220,350" fill="none" stroke="#a8d7e6" stroke-width="7.6" stroke-linecap="round" opacity="0.95"/>
+<path d="M60,375 C140,375 140,435 220,435" fill="none" stroke="#d1d1d1" stroke-width="68.4" stroke-linecap="round" opacity="0.95"/>
+<path d="M220,350 C300,350 310,341 390,341" fill="none" stroke="#a8d7e6" stroke-width="2.0" stroke-linecap="round" opacity="0.95"/>
+<path d="M220,350 C300,350 310,419 390,419" fill="none" stroke="#d1d1d1" stroke-width="7.6" stroke-linecap="round" opacity="0.95"/>
+<path d="M390,341 C470,341 480,331 560,331" fill="none" stroke="#a8d7e6" stroke-width="2.0" stroke-linecap="round" opacity="0.95"/>
+<path d="M390,341 C470,341 480,391 560,391" fill="none" stroke="#d1d1d1" stroke-width="2.0" stroke-linecap="round" opacity="0.95"/>
+<path d="M560,331 C640,331 650,317 730,317" fill="none" stroke="#7ee483" stroke-width="2.0" stroke-linecap="round" opacity="0.95"/>
+<path d="M560,331 C640,331 650,369 730,369" fill="none" stroke="#d1d1d1" stroke-width="2.0" stroke-linecap="round" opacity="0.95"/>
+<rect x="52" y="337.0" width="16" height="76.0" fill="#d7d7d7" stroke="#777" stroke-width="0.7"/>
+<rect x="212" y="341.0" width="16" height="18" fill="#d7d7d7" stroke="#777" stroke-width="0.7"/>
+<rect x="382" y="332.0" width="16" height="18" fill="#d7d7d7" stroke="#777" stroke-width="0.7"/>
+<rect x="552" y="322.0" width="16" height="18" fill="#d7d7d7" stroke="#777" stroke-width="0.7"/>
+<rect x="248" y="400.8" width="16" height="68.39999999999999" fill="#ef7777" stroke="#777" stroke-width="0.7"/>
+<text x="302" y="435" font-family="Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#222222">Build failed</text>
+<text x="398" y="439" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#e70d23">X</text>
+<rect x="418" y="413.0" width="16" height="12" fill="#ef7777" stroke="#777" stroke-width="0.7"/>
+<text x="472" y="419" font-family="Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#222222">Didn&#x27;t reach</text>
+<text x="472" y="436" font-family="Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#222222">vulnerable functions</text>
+<text x="568" y="423" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#e70d23">X</text>
+<text x="642" y="391" font-family="Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#222222">Test passed</text>
+<text x="642" y="408" font-family="Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#222222">in vulnerable state</text>
+<text x="738" y="395" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#e70d23">X</text>
+<text x="812" y="317" font-family="Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#222222">Succeeded</text>
+<text x="908" y="321" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#008c13">OK</text>
+<text x="812" y="369" font-family="Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#222222">Failed</text>
+<text x="812" y="386" font-family="Arial, sans-serif" font-size="14" font-weight="400" text-anchor="start" fill="#222222">inspection</text>
+<text x="908" y="373" font-family="Arial, sans-serif" font-size="20" font-weight="700" text-anchor="start" fill="#e70d23">X</text>
+<text x="26" y="380" font-family="Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#222222">30</text>
+<text x="140.0" y="355" font-family="Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#222222">3</text>
+<text x="172" y="440" font-family="Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#222222">27</text>
+<text x="305.0" y="424" font-family="Arial, sans-serif" font-size="14" font-weight="700" text-anchor="middle" fill="#222222">3</text>
+</svg>

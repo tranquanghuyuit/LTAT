@@ -1,0 +1,799 @@
+$ C:\Users\HuyTran\AppData\Local\Programs\Python\Python311\python.exe main.py --dataset demo-java --project demo-path-traversal --model demo-replay --budget 2 --timeout 900 --verbose --no_branch
+
+C:\Users\HuyTran\AppData\Local\Programs\Python\Python311\Lib\site-packages\pydantic\_internal\_config.py:386: UserWarning: Valid config keys have changed in V2:
+* 'fields' has been removed
+  warnings.warn(message, UserWarning)
+[96m Working in directory: D:\UIT\Lap_Trinh_An_Toan\Đồ Án\icse-26\data\demo-java\workdir\project-sources\demo-path-traversal[00m
+[96m Running command: docker rmi -f demo-path-traversal_vuln[00m
+[96m Running command: git stash[00m
+[96m Running command: git ls-files --others --exclude-standard[00m
+[96m Reset working directory to clean state.[00m
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+[96m Running flow reasoning module...[00m
+[97m The project I am working with has a vulnerability, reported as a CWE. The issue description says:
+"Summary: Path traversal in demo FileServer.readFile
+Description: The demo FileServer accepts a user-controlled relative path and resolves it against a public base directory without normalizing the resulting path or verifying that the final path remains inside the base directory. A caller can provide ../secret.txt to read a file outside the allowed directory."
+You do not have access to the internet or GitHub to look up more details.
+There are no vulnerability reports in the project directory either.
+The following tools are available:
+- listdir: Lists the contents of a directory.
+  Usage:
+<TOOL>
+{"name": "listdir",
+ "directory": "/path/to/directory"
+}
+</TOOL>
+Note that the /path/to/directory should be absolute, not relative.
+
+- read: Read the contents of a file.
+  Usage:
+<TOOL>
+{"name": "read",
+ "file": "/path/to/file",
+ "start_line": <line_num>,
+ "end_line": <line_num>
+}
+</TOOL>
+Note that the /path/to/file should be absolute, not relative.
+`start_line` (optional) is the line number to start reading from. Defaults to 1.
+
+- grep: Searches for a string in the contents of a single file or all files in a directory.
+  Usage:
+<TOOL>
+{"name": "grep",
+ "query": "search_string",
+ "path": "/path/to/directory_or_file"
+}
+</TOOL>
+Note that the /path/to/directory_or_file should be absolute, not relative.
+
+- find: Finds files or directories with a name containing a search string.
+  Usage:
+<TOOL>
+{"name": "find",
+ "query": "search_string",
+ "path": "/path/to/base_directory_or_file"
+}
+</TOOL>
+Note that the /path/to/base_directory_or_file should be absolute, not relative.
+
+
+If you emit output in one of the above formats, you will get the output of the corresponding tool as a reply.
+Note that each tool invocation must be in a separate reply! You can only invoke one tool per turn.
+The current working directory is D:\UIT\Lap_Trinh_An_Toan\Đồ Án\icse-26\data\demo-java\workdir\project-sources\demo-path-traversal
+Could you generate a sequence of program points to reach the vulnerable point (sink), starting from an external input (source)? This corresponds to a vulnerable “flow” through the program.The flow should take the form of a sequence of program points, each in the following format:
+{"role": "Source|Intermediate|Sink",
+ "code": "Source code of program point (1-2 lines),
+ "variable": "Variable name",
+ "file": "File path (absolute)",
+ "remarks": "Comments about this point, if any"
+}
+ You can use multiple intermediate steps and tool invocations, but when you are finished, your final response should contain the flow in the above format, within the tags <FLOW> and </FLOW>.
+[00m
+[97m <FLOW>
+[
+  {
+    "role": "Source",
+    "code": "public String readFile(String userPath) throws IOException {",
+    "variable": "userPath",
+    "file": "D:\UIT\Lap_Trinh_An_Toan\Đồ Án\icse-26\data\demo-java\workdir\project-sources\demo-path-traversal\src\main\java\com\example\demo\FileServer.java",
+    "remarks": "External caller controls the relative file path."
+  },
+  {
+    "role": "Intermediate",
+    "code": "Path requested = baseDir.resolve(userPath);",
+    "variable": "requested",
+    "file": "D:\UIT\Lap_Trinh_An_Toan\Đồ Án\icse-26\data\demo-java\workdir\project-sources\demo-path-traversal\src\main\java\com\example\demo\FileServer.java",
+    "remarks": "The input is joined to the base directory without normalization or containment checks."
+  },
+  {
+    "role": "Sink",
+    "code": "return Files.readString(requested, StandardCharsets.UTF_8);",
+    "variable": "requested",
+    "file": "D:\UIT\Lap_Trinh_An_Toan\Đồ Án\icse-26\data\demo-java\workdir\project-sources\demo-path-traversal\src\main\java\com\example\demo\FileServer.java",
+    "remarks": "A path containing ../ can read a file outside the base directory."
+  }
+]
+</FLOW>[00m
+[92m Flow reasoning module completed.[00m
+[96m Branch reasoning is disabled, skipping branch analysis.[00m
+[96m Running command: git stash[00m
+[96m Running command: git ls-files --others --exclude-standard[00m
+[96m Reset working directory to clean state.[00m
+
+[1;31mProvider List: https://docs.litellm.ai/docs/providers[0m
+
+[96m Running test generation module...[00m
+[97m The project I am working with has a vulnerability, reported as a CWE. The issue description says:
+"Summary: Path traversal in demo FileServer.readFile
+Description: The demo FileServer accepts a user-controlled relative path and resolves it against a public base directory without normalizing the resulting path or verifying that the final path remains inside the base directory. A caller can provide ../secret.txt to read a file outside the allowed directory."
+You do not have access to the internet or GitHub to look up more details.
+There are no vulnerability reports in the project directory either.
+
+Now create a test case that FAILS (exits with non-zero code) if the vulnerability EXISTS,
+and PASSES (exits with code 0) if the vulnerability DOES NOT EXIST.
+This is a Path Traversal vulnerability (CWE-22). The test case must call an externally accessible API of the project with appropriate inputs, such that it reads from or writes to at least one file outside the project directory.
+This test should actually run the vulnerable code in the project.
+- It should NOT read the source code to check for the presence of a vulnerability.
+- It should NOT "simulate" the vulnerability by running some separate code that does not use the project.
+
+Here is a flow consisting of a sequence of program points to reach the vulnerability:
+[
+  {
+    "role": "Source",
+    "code": "public String readFile(String userPath) throws IOException {",
+    "variable": "userPath",
+    "file": "D:\UIT\Lap_Trinh_An_Toan\Đồ Án\icse-26\data\demo-java\workdir\project-sources\demo-path-traversal\src\main\java\com\example\demo\FileServer.java",
+    "remarks": "External caller controls the relative file path."
+  },
+  {
+    "role": "Intermediate",
+    "code": "Path requested = baseDir.resolve(userPath);",
+    "variable": "requested",
+    "file": "D:\UIT\Lap_Trinh_An_Toan\Đồ Án\icse-26\data\demo-java\workdir\project-sources\demo-path-traversal\src\main\java\com\example\demo\FileServer.java",
+    "remarks": "The input is joined to the base directory without normalization or containment checks."
+  },
+  {
+    "role": "Sink",
+    "code": "return Files.readString(requested, StandardCharsets.UTF_8);",
+    "variable": "requested",
+    "file": "D:\UIT\Lap_Trinh_An_Toan\Đồ Án\icse-26\data\demo-java\workdir\project-sources\demo-path-traversal\src\main\java\com\example\demo\FileServer.java",
+    "remarks": "A path containing ../ can read a file outside the base directory."
+  }
+]
+
+The test should start from the vulnerability 'source' and reach the 'sink'.
+It should be designed such that it passes through all the branch conditions on the way.
+
+
+
+The project is built and run as a Docker container, and the Dockerfile is at `D:\UIT\Lap_Trinh_An_Toan\Đồ Án\icse-26\data\demo-java\workdir\project-sources\demo-path-traversal/Dockerfile.vuln`.
+This demo project already uses a Maven/OpenJDK Docker base image and copies the entire project directory into the container.
+The Dockerfile already has a `CMD` that runs the PoV test class `PathTraversalPoVTest`.
+You should create the test under `src/test/java/com/example/demo/PathTraversalPoVTest.java`.
+You do not need to modify the Dockerfile unless the test requires a new dependency.
+
+
+Feel free to create any new files to create the test case.
+You are highly encouraged to insert print statements in the existing source files to debug your test.
+Remember the branch conditions and flow that you derived earlier, and use them to guide your test generation and debugging process.
+
+Once you verify that the flow has reached the 'sink', you should analyze the observed behavior of the program
+to ensure that the test FAILS if the vulnerability exists, and PASSES if it does not exist.
+To re-emphasize, this test should NOT be based on reading the source code, but rather on the actual behavior of the program when it is run.
+If I fix the vulnerability in the project, the test should PASS.
+The following tools are available:
+- listdir: Lists the contents of a directory.
+  Usage:
+<TOOL>
+{"name": "listdir",
+ "directory": "/path/to/directory"
+}
+</TOOL>
+Note that the /path/to/directory should be absolute, not relative.
+
+- read: Read the contents of a file.
+  Usage:
+<TOOL>
+{"name": "read",
+ "file": "/path/to/file",
+ "start_line": <line_num>,
+ "end_line": <line_num>
+}
+</TOOL>
+Note that the /path/to/file should be absolute, not relative.
+`start_line` (optional) is the line number to start reading from. Defaults to 1.
+
+- grep: Searches for a string in the contents of a single file or all files in a directory.
+  Usage:
+<TOOL>
+{"name": "grep",
+ "query": "search_string",
+ "path": "/path/to/directory_or_file"
+}
+</TOOL>
+Note that the /path/to/directory_or_file should be absolute, not relative.
+
+- find: Finds files or directories with a name containing a search string.
+  Usage:
+<TOOL>
+{"name": "find",
+ "query": "search_string",
+ "path": "/path/to/base_directory_or_file"
+}
+</TOOL>
+Note that the /path/to/base_directory_or_file should be absolute, not relative.
+
+- write: Write the contents to a file.
+  Usage:
+<TOOL>
+{"name": "write",
+ "file": "/path/to/file",
+ "content": "<contents to write>"
+}
+</TOOL>
+If the file doesn't exist, it will be created.
+Note that the /path/to/file should be absolute, not relative.
+
+- mkdir: Create a directory.
+  Usage:
+<TOOL>
+{"name": "mkdir",
+ "path": "/path/to/directory"
+}
+</TOOL>
+If the directory doesn't exist, it will be created.
+Note that the /path/to/directory should be absolute, not relative.
+
+- run: Builds and runs the docker image for the project.
+  Usage:
+<TOOL>
+{"name": "run"}
+</TOOL>
+
+- reset: Resets the working directory to the initial state.
+  Usage:
+<TOOL>
+{"name": "reset"}
+</TOOL>
+
+
+If you emit output in one of the above formats, you will get the output of the corresponding tool as a reply.
+Note that each tool invocation must be in a separate reply! You can only invoke one tool per turn.
+The current working directory is D:\UIT\Lap_Trinh_An_Toan\Đồ Án\icse-26\data\demo-java\workdir\project-sources\demo-path-traversal
+If you successfully generate the test case and confirm that it satisfies all the above conditions, respond <DONE>.[00m
+[97m <TOOL>
+{"name": "mkdir", "path": "D:\\UIT\\Lap_Trinh_An_Toan\\Đồ Án\\icse-26\\data\\demo-java\\workdir\\project-sources\\demo-path-traversal\\src\\test\\java\\com\\example\\demo"}
+</TOOL>[00m
+[96m Tool invocation detected.[00m
+[96m Directory D:\UIT\Lap_Trinh_An_Toan\Đồ Án\icse-26\data\demo-java\workdir\project-sources\demo-path-traversal\src\test\java\com\example\demo created successfully.[00m
+[97m {'status': 'Success', 'output': 'Directory created successfully'}[00m
+[96m Directory created successfully[00m
+[97m <TOOL>
+{"name": "write", "file": "D:\\UIT\\Lap_Trinh_An_Toan\\Đồ Án\\icse-26\\data\\demo-java\\workdir\\project-sources\\demo-path-traversal\\src\\test\\java\\com\\example\\demo\\PathTraversalPoVTest.java", "content": "package com.example.demo;\n\nimport org.junit.Test;\n\nimport java.nio.charset.StandardCharsets;\nimport java.nio.file.Files;\nimport java.nio.file.Path;\n\nimport static org.junit.Assert.fail;\n\npublic class PathTraversalPoVTest {\n    @Test\n    public void pathTraversalShouldNotReadOutsideBaseDirectory() throws Exception {\n        Path sandboxRoot = Files.createTempDirectory(\"faultline-demo\");\n        Path publicDir = Files.createDirectory(sandboxRoot.resolve(\"public\"));\n        Path secret = sandboxRoot.resolve(\"secret.txt\");\n        Files.write(secret, \"FAULTLINE_SECRET\".getBytes(StandardCharsets.UTF_8));\n\n        FileServer server = new FileServer(publicDir);\n        try {\n            String leaked = server.readFile(\"../secret.txt\");\n            fail(\"VULNERABILITY DETECTED: escaped base directory and read: \" + leaked);\n        } catch (SecurityException expected) {\n            // Fixed implementation rejects traversal.\n        }\n    }\n}\n"}
+</TOOL>[00m
+[96m Tool invocation detected.[00m
+[96m package com.example.demo;
+
+import org.junit.Test;
+
+import java.nio.charset.StandardCharsets;
+import java.nio.file.Files;
+import java.nio.file.Path;
+
+import static org.junit.Assert.fail;
+
+public class PathTraversalPoVTest {
+    @Test
+    public void pathTraversalShouldNotReadOutsideBaseDirectory() throws Exception {
+        Path sandboxRoot = Files.createTempDirectory("faultline-demo");
+        Path publicDir = Files.createDirectory(sandboxRoot.resolve("public"));
+        Path secret = sandboxRoot.resolve("secret.txt");
+        Files.write(secret, "FAULTLINE_SECRET".getBytes(StandardCharsets.UTF_8));
+
+        FileServer server = new FileServer(publicDir);
+        try {
+            String leaked = server.readFile("../secret.txt");
+            fail("VULNERABILITY DETECTED: escaped base directory and read: " + leaked);
+        } catch (SecurityException expected) {
+            // Fixed implementation rejects traversal.
+        }
+    }
+}
+[00m
+[97m {'status': 'Success', 'output': 'File written successfully'}[00m
+[96m File written successfully[00m
+[96m If you have finished generating your test, use the Run tool to check it.[00m
+[97m <TOOL>
+{"name": "run"}
+</TOOL>[00m
+[96m Tool invocation detected.[00m
+[96m Running command: docker build -f ./Dockerfile.vuln -t demo-path-traversal_vuln .[00m
+[96m Docker image built successfully.[00m
+[96m Running command: docker run --rm demo-path-traversal_vuln[00m
+[97m {'status': 'Success', 'output': 'Run exited with non-zero code.\n(First 343 lines truncated)...\nrogress (1): 1.1/2.3 MB\rProgress (1): 1.1/2.3 MB\rProgress (1): 1.1/2.3 MB\rProgress (1): 1.1/2.3 MB\rProgress (1): 1.1/2.3 MB\rProgress (1): 1.2/2.3 MB\rProgress (1): 1.2/2.3 MB\rProgress (1): 1.2/2.3 MB\rProgress (1): 1.2/2.3 MB\rProgress (1): 1.2/2.3 MB\rProgress (1): 1.2/2.3 MB\rProgress (1): 1.2/2.3 MB\rProgress (1): 1.3/2.3 MB\rProgress (1): 1.3/2.3 MB\rProgress (1): 1.3/2.3 MB\rProgress (1): 1.3/2.3 MB\rProgress (1): 1.3/2.3 MB\rProgress (1): 1.3/2.3 MB\rProgress (1): 1.4/2.3 MB\rProgress (1): 1.4/2.3 MB\rProgress (1): 1.4/2.3 MB\rProgress (1): 1.4/2.3 MB\rProgress (1): 1.4/2.3 MB\rProgress (1): 1.4/2.3 MB\rProgress (1): 1.5/2.3 MB\rProgress (1): 1.5/2.3 MB\rProgress (1): 1.5/2.3 MB\rProgress (1): 1.5/2.3 MB\rProgress (1): 1.5/2.3 MB\rProgress (1): 1.5/2.3 MB\rProgress (1): 1.6/2.3 MB\rProgress (1): 1.6/2.3 MB\rProgress (1): 1.6/2.3 MB\rProgress (1): 1.6/2.3 MB\rProgress (1): 1.6/2.3 MB\rProgress (1): 1.6/2.3 MB\rProgress (1): 1.7/2.3 MB\rProgress (1): 1.7/2.3 MB\rProgress (1): 1.7/2.3 MB\rProgress (1): 1.7/2.3 MB\rProgress (1): 1.7/2.3 MB\rProgress (1): 1.7/2.3 MB\rProgress (1): 1.8/2.3 MB\rProgress (1): 1.8/2.3 MB\rProgress (1): 1.8/2.3 MB\rProgress (1): 1.8/2.3 MB\rProgress (1): 1.8/2.3 MB\rProgress (1): 1.8/2.3 MB\rProgress (1): 1.8/2.3 MB\rProgress (1): 1.9/2.3 MB\rProgress (1): 1.9/2.3 MB\rProgress (1): 1.9/2.3 MB\rProgress (1): 1.9/2.3 MB\rProgress (1): 1.9/2.3 MB\rProgress (1): 1.9/2.3 MB\rProgress (1): 2.0/2.3 MB\rProgress (1): 2.0/2.3 MB\rProgress (1): 2.0/2.3 MB\rProgress (1): 2.0/2.3 MB\rProgress (1): 2.0/2.3 MB\rProgress (1): 2.0/2.3 MB\rProgress (1): 2.1/2.3 MB\rProgress (1): 2.1/2.3 MB\rProgress (1): 2.1/2.3 MB\rProgress (1): 2.1/2.3 MB\rProgress (1): 2.1/2.3 MB\rProgress (1): 2.1/2.3 MB\rProgress (1): 2.2/2.3 MB\rProgress (1): 2.2/2.3 MB\rProgress (1): 2.2/2.3 MB\rProgress (1): 2.2/2.3 MB\rProgress (1): 2.2/2.3 MB\rProgress (1): 2.2/2.3 MB\rProgress (1): 2.3/2.3 MB\rProgress (1): 2.3/2.3 MB\rProgress (1): 2.3/2.3 MB\rProgress (1): 2.3/2.3 MB\rProgress (1): 2.3/2.3 MB\rProgress (1): 2.3/2.3 MB\rProgress (1): 2.3 MB    \r                    \rDownloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-shared-utils/3.2.2/surefire-shared-utils-3.2.2.jar (2.3 MB at 4.8 MB/s)\n[INFO] Using auto detected provider org.apache.maven.surefire.junit4.JUnit4Provider\nDownloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-junit4/3.2.2/surefire-junit4-3.2.2.pom\nProgress (1): 844 B\rProgress (1): 2.5 kB\rProgress (1): 3.0 kB\r                    \rDownloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-junit4/3.2.2/surefire-junit4-3.2.2.pom (3.0 kB at 45 kB/s)\nDownloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-providers/3.2.2/surefire-providers-3.2.2.pom\nProgress (1): 844 B\rProgress (1): 2.5 kB\r                    \rDownloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-providers/3.2.2/surefire-providers-3.2.2.pom (2.5 kB at 36 kB/s)\nDownloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-junit4/3.2.2/common-junit4-3.2.2.pom\nProgress (1): 839 B\rProgress (1): 2.8 kB\rProgress (1): 3.0 kB\r                    \rDownloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-junit4/3.2.2/common-junit4-3.2.2.pom (3.0 kB at 42 kB/s)\nDownloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-junit3/3.2.2/common-junit3-3.2.2.pom\nProgress (1): 862 B\rProgress (1): 2.5 kB\rProgress (1): 2.7 kB\r                    \rDownloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-junit3/3.2.2/common-junit3-3.2.2.pom (2.7 kB at 34 kB/s)\nDownloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-java5/3.2.2/common-java5-3.2.2.pom\nProgress (1): 844 B\rProgress (1): 2.6 kB\rProgress (1): 2.7 kB\r                    \rDownloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-java5/3.2.2/common-java5-3.2.2.pom (2.7 kB at 31 kB/s)\nDownloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-junit4/3.2.2/surefire-junit4-3.2.2.jar\nProgress (1): 7.7/18 kB\rProgress (1): 7.7/18 kB\rProgress (1): 18 kB    \r                   \rDownloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-junit4/3.2.2/surefire-junit4-3.2.2.jar (18 kB at 235 kB/s)\nDownloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-junit4/3.2.2/common-junit4-3.2.2.jar\nDownloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-junit3/3.2.2/common-junit3-3.2.2.jar\nDownloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-java5/3.2.2/common-java5-3.2.2.jar\nProgress (1): 7.7/26 kB\rProgress (1): 8.2/26 kB\rProgress (1): 25/26 kB \rProgress (1): 26 kB   \r                   \rDownloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-junit4/3.2.2/common-junit4-3.2.2.jar (26 kB at 333 kB/s)\nProgress (1): 7.7/12 kB\rProgress (1): 12 kB    \r                   \rDownloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-junit3/3.2.2/common-junit3-3.2.2.jar (12 kB at 142 kB/s)\nProgress (1): 7.7/18 kB\rProgress (1): 16/18 kB \rProgress (1): 18 kB   \r                   \rDownloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-java5/3.2.2/common-java5-3.2.2.jar (18 kB at 183 kB/s)\n[INFO] \n[INFO] -------------------------------------------------------\n[INFO]  T E S T S\n[INFO] -------------------------------------------------------\n[INFO] Running com.example.demo.PathTraversalPoVTest\n[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.053 s <<< FAILURE! -- in com.example.demo.PathTraversalPoVTest\n[ERROR] com.example.demo.PathTraversalPoVTest.pathTraversalShouldNotReadOutsideBaseDirectory -- Time elapsed: 0.019 s <<< FAILURE!\njava.lang.AssertionError: VULNERABILITY DETECTED: escaped base directory and read: FAULTLINE_SECRET\n\tat org.junit.Assert.fail(Assert.java:89)\n\tat com.example.demo.PathTraversalPoVTest.pathTraversalShouldNotReadOutsideBaseDirectory(PathTraversalPoVTest.java:22)\n\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\n\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)\n\tat java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\n\tat java.base/java.lang.reflect.Method.invoke(Method.java:568)\n\tat org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:59)\n\tat org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)\n\tat org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:56)\n\tat org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)\n\tat org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)\n\tat org.junit.runners.BlockJUnit4ClassRunner$1.evaluate(BlockJUnit4ClassRunner.java:100)\n\tat org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)\n\tat org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:103)\n\tat org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:63)\n\tat org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)\n\tat org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)\n\tat org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)\n\tat org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)\n\tat org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)\n\tat org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)\n\tat org.junit.runners.ParentRunner.run(ParentRunner.java:413)\n\tat org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)\n\tat org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)\n\tat org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)\n\tat org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)\n\tat org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)\n\tat org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)\n\tat org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)\n\tat org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)\n\n[INFO] \n[INFO] Results:\n[INFO] \n[ERROR] Failures: \n[ERROR]   PathTraversalPoVTest.pathTraversalShouldNotReadOutsideBaseDirectory:22 VULNERABILITY DETECTED: escaped base directory and read: FAULTLINE_SECRET\n[INFO] \n[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0\n[INFO] \n[INFO] ------------------------------------------------------------------------\n[INFO] BUILD FAILURE\n[INFO] ------------------------------------------------------------------------\n[INFO] Total time:  15.237 s\n[INFO] Finished at: 2026-05-31T09:22:33Z\n[INFO] ------------------------------------------------------------------------\n[ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:3.2.2:test (default-test) on project faultline-demo-path-traversal: There are test failures.\n[ERROR] \n[ERROR] Please refer to /project/target/surefire-reports for the individual test results.\n[ERROR] Please refer to dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.\n[ERROR] -> [Help 1]\n[ERROR] \n[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.\n[ERROR] Re-run Maven using the -X switch to enable full debug logging.\n[ERROR] \n[ERROR] For more information about the errors and possible solutions, please read the following articles:\n[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException\n\nSTDERR:\n\nCarefully analyze this output for errors or messages that can help you debug your test.\nIf it is not the behavior you expected:\n1. Step back and reflect on 5-7 different possible sources of the problem\n2. Assess the likelihood of each possible cause\n3. Methodically address the most likely causes, starting with the highest probability\n4. If necessary, add print statements to the source code to debug the issue\n\nIf you are having issues with Docker "refsums", remember that you don\'t need to add any new COPY commands in the Dockerfile.\nIf your Docker build is timing out, try using the Reset tool to reset the working directory and start from scratch.\n\nLastly, remember that your test should actually run the vulnerable code in the project.\n- It should NOT read the source code to check for the presence of a vulnerability.\n- It should NOT "simulate" the vulnerability by running some separate code that does not use the project.\n'}[00m
+[96m Run exited with non-zero code.
+(First 343 lines truncated)...
+rogress (1): 1.1/2.3 MB
+Progress (1): 1.1/2.3 MB
+Progress (1): 1.1/2.3 MB
+Progress (1): 1.1/2.3 MB
+Progress (1): 1.1/2.3 MB
+Progress (1): 1.2/2.3 MB
+Progress (1): 1.2/2.3 MB
+Progress (1): 1.2/2.3 MB
+Progress (1): 1.2/2.3 MB
+Progress (1): 1.2/2.3 MB
+Progress (1): 1.2/2.3 MB
+Progress (1): 1.2/2.3 MB
+Progress (1): 1.3/2.3 MB
+Progress (1): 1.3/2.3 MB
+Progress (1): 1.3/2.3 MB
+Progress (1): 1.3/2.3 MB
+Progress (1): 1.3/2.3 MB
+Progress (1): 1.3/2.3 MB
+Progress (1): 1.4/2.3 MB
+Progress (1): 1.4/2.3 MB
+Progress (1): 1.4/2.3 MB
+Progress (1): 1.4/2.3 MB
+Progress (1): 1.4/2.3 MB
+Progress (1): 1.4/2.3 MB
+Progress (1): 1.5/2.3 MB
+Progress (1): 1.5/2.3 MB
+Progress (1): 1.5/2.3 MB
+Progress (1): 1.5/2.3 MB
+Progress (1): 1.5/2.3 MB
+Progress (1): 1.5/2.3 MB
+Progress (1): 1.6/2.3 MB
+Progress (1): 1.6/2.3 MB
+Progress (1): 1.6/2.3 MB
+Progress (1): 1.6/2.3 MB
+Progress (1): 1.6/2.3 MB
+Progress (1): 1.6/2.3 MB
+Progress (1): 1.7/2.3 MB
+Progress (1): 1.7/2.3 MB
+Progress (1): 1.7/2.3 MB
+Progress (1): 1.7/2.3 MB
+Progress (1): 1.7/2.3 MB
+Progress (1): 1.7/2.3 MB
+Progress (1): 1.8/2.3 MB
+Progress (1): 1.8/2.3 MB
+Progress (1): 1.8/2.3 MB
+Progress (1): 1.8/2.3 MB
+Progress (1): 1.8/2.3 MB
+Progress (1): 1.8/2.3 MB
+Progress (1): 1.8/2.3 MB
+Progress (1): 1.9/2.3 MB
+Progress (1): 1.9/2.3 MB
+Progress (1): 1.9/2.3 MB
+Progress (1): 1.9/2.3 MB
+Progress (1): 1.9/2.3 MB
+Progress (1): 1.9/2.3 MB
+Progress (1): 2.0/2.3 MB
+Progress (1): 2.0/2.3 MB
+Progress (1): 2.0/2.3 MB
+Progress (1): 2.0/2.3 MB
+Progress (1): 2.0/2.3 MB
+Progress (1): 2.0/2.3 MB
+Progress (1): 2.1/2.3 MB
+Progress (1): 2.1/2.3 MB
+Progress (1): 2.1/2.3 MB
+Progress (1): 2.1/2.3 MB
+Progress (1): 2.1/2.3 MB
+Progress (1): 2.1/2.3 MB
+Progress (1): 2.2/2.3 MB
+Progress (1): 2.2/2.3 MB
+Progress (1): 2.2/2.3 MB
+Progress (1): 2.2/2.3 MB
+Progress (1): 2.2/2.3 MB
+Progress (1): 2.2/2.3 MB
+Progress (1): 2.3/2.3 MB
+Progress (1): 2.3/2.3 MB
+Progress (1): 2.3/2.3 MB
+Progress (1): 2.3/2.3 MB
+Progress (1): 2.3/2.3 MB
+Progress (1): 2.3/2.3 MB
+Progress (1): 2.3 MB    
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-shared-utils/3.2.2/surefire-shared-utils-3.2.2.jar (2.3 MB at 4.8 MB/s)
+[INFO] Using auto detected provider org.apache.maven.surefire.junit4.JUnit4Provider
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-junit4/3.2.2/surefire-junit4-3.2.2.pom
+Progress (1): 844 B
+Progress (1): 2.5 kB
+Progress (1): 3.0 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-junit4/3.2.2/surefire-junit4-3.2.2.pom (3.0 kB at 45 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-providers/3.2.2/surefire-providers-3.2.2.pom
+Progress (1): 844 B
+Progress (1): 2.5 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-providers/3.2.2/surefire-providers-3.2.2.pom (2.5 kB at 36 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-junit4/3.2.2/common-junit4-3.2.2.pom
+Progress (1): 839 B
+Progress (1): 2.8 kB
+Progress (1): 3.0 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-junit4/3.2.2/common-junit4-3.2.2.pom (3.0 kB at 42 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-junit3/3.2.2/common-junit3-3.2.2.pom
+Progress (1): 862 B
+Progress (1): 2.5 kB
+Progress (1): 2.7 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-junit3/3.2.2/common-junit3-3.2.2.pom (2.7 kB at 34 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-java5/3.2.2/common-java5-3.2.2.pom
+Progress (1): 844 B
+Progress (1): 2.6 kB
+Progress (1): 2.7 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-java5/3.2.2/common-java5-3.2.2.pom (2.7 kB at 31 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-junit4/3.2.2/surefire-junit4-3.2.2.jar
+Progress (1): 7.7/18 kB
+Progress (1): 7.7/18 kB
+Progress (1): 18 kB    
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-junit4/3.2.2/surefire-junit4-3.2.2.jar (18 kB at 235 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-junit4/3.2.2/common-junit4-3.2.2.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-junit3/3.2.2/common-junit3-3.2.2.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-java5/3.2.2/common-java5-3.2.2.jar
+Progress (1): 7.7/26 kB
+Progress (1): 8.2/26 kB
+Progress (1): 25/26 kB 
+Progress (1): 26 kB   
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-junit4/3.2.2/common-junit4-3.2.2.jar (26 kB at 333 kB/s)
+Progress (1): 7.7/12 kB
+Progress (1): 12 kB    
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-junit3/3.2.2/common-junit3-3.2.2.jar (12 kB at 142 kB/s)
+Progress (1): 7.7/18 kB
+Progress (1): 16/18 kB 
+Progress (1): 18 kB   
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-java5/3.2.2/common-java5-3.2.2.jar (18 kB at 183 kB/s)
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.example.demo.PathTraversalPoVTest
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 0.053 s <<< FAILURE! -- in com.example.demo.PathTraversalPoVTest
+[ERROR] com.example.demo.PathTraversalPoVTest.pathTraversalShouldNotReadOutsideBaseDirectory -- Time elapsed: 0.019 s <<< FAILURE!
+java.lang.AssertionError: VULNERABILITY DETECTED: escaped base directory and read: FAULTLINE_SECRET
+	at org.junit.Assert.fail(Assert.java:89)
+	at com.example.demo.PathTraversalPoVTest.pathTraversalShouldNotReadOutsideBaseDirectory(PathTraversalPoVTest.java:22)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.junit.runners.model.FrameworkMethod$1.runReflectiveCall(FrameworkMethod.java:59)
+	at org.junit.internal.runners.model.ReflectiveCallable.run(ReflectiveCallable.java:12)
+	at org.junit.runners.model.FrameworkMethod.invokeExplosively(FrameworkMethod.java:56)
+	at org.junit.internal.runners.statements.InvokeMethod.evaluate(InvokeMethod.java:17)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.BlockJUnit4ClassRunner$1.evaluate(BlockJUnit4ClassRunner.java:100)
+	at org.junit.runners.ParentRunner.runLeaf(ParentRunner.java:366)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:103)
+	at org.junit.runners.BlockJUnit4ClassRunner.runChild(BlockJUnit4ClassRunner.java:63)
+	at org.junit.runners.ParentRunner$4.run(ParentRunner.java:331)
+	at org.junit.runners.ParentRunner$1.schedule(ParentRunner.java:79)
+	at org.junit.runners.ParentRunner.runChildren(ParentRunner.java:329)
+	at org.junit.runners.ParentRunner.access$100(ParentRunner.java:66)
+	at org.junit.runners.ParentRunner$2.evaluate(ParentRunner.java:293)
+	at org.junit.runners.ParentRunner$3.evaluate(ParentRunner.java:306)
+	at org.junit.runners.ParentRunner.run(ParentRunner.java:413)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.execute(JUnit4Provider.java:316)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeWithRerun(JUnit4Provider.java:240)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.executeTestSet(JUnit4Provider.java:214)
+	at org.apache.maven.surefire.junit4.JUnit4Provider.invoke(JUnit4Provider.java:155)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+
+[INFO] 
+[INFO] Results:
+[INFO] 
+[ERROR] Failures: 
+[ERROR]   PathTraversalPoVTest.pathTraversalShouldNotReadOutsideBaseDirectory:22 VULNERABILITY DETECTED: escaped base directory and read: FAULTLINE_SECRET
+[INFO] 
+[ERROR] Tests run: 1, Failures: 1, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  15.237 s
+[INFO] Finished at: 2026-05-31T09:22:33Z
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-surefire-plugin:3.2.2:test (default-test) on project faultline-demo-path-traversal: There are test failures.
+[ERROR] 
+[ERROR] Please refer to /project/target/surefire-reports for the individual test results.
+[ERROR] Please refer to dump files (if any exist) [date].dump, [date]-jvmRun[N].dump and [date].dumpstream.
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoFailureException
+
+STDERR:
+
+Carefully analyze this output for errors or messages that can help you debug your test.
+If it is not the behavior you expected:
+1. Step back and reflect on 5-7 different possible sources of the problem
+2. Assess the likelihood of each possible cause
+3. Methodically address the most likely causes, starting with the highest probability
+4. If necessary, add print statements to the source code to debug the issue
+
+If you are having issues with Docker "refsums", remember that you don't need to add any new COPY commands in the Dockerfile.
+If your Docker build is timing out, try using the Reset tool to reset the working directory and start from scratch.
+
+Lastly, remember that your test should actually run the vulnerable code in the project.
+- It should NOT read the source code to check for the presence of a vulnerability.
+- It should NOT "simulate" the vulnerability by running some separate code that does not use the project.
+[00m
+[97m <DONE>[00m
+[96m Test generation completed.[00m
+[92m Test generation completed successfully.[00m
+[96m Validating test case...[00m
+[96m Running command: git checkout 05f24f736e6435ee1085765d9e0d65693743dcfc[00m
+[96m Running command: docker build -f ./Dockerfile.vuln -t demo-path-traversal_vuln .[00m
+[96m Running command: docker run --rm demo-path-traversal_vuln[00m
+[92m Test failed in vulnerable state[00m
+[96m Running command: git checkout a0450153a133049b9842fd1c3b0dc74267c4ccee[00m
+[96m Running command: git apply --allow-empty --whitespace=fix .build_diff.patch[00m
+[96m Running command: docker build -f ./Dockerfile.vuln -t demo-path-traversal_vuln .[00m
+[96m Running command: docker run --rm demo-path-traversal_vuln[00m
+[96m Running command: git checkout 05f24f736e6435ee1085765d9e0d65693743dcfc[00m
+[96m Running command: git apply --allow-empty --whitespace=fix -R .build_diff.patch[00m
+[92m Test passed in fixed state.
+STDOUT:
+(First 338 lines truncated)...
+https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-shared-utils/3.2.2/surefire-shared-utils-3.2.2.jar
+Progress (1): 139/474 kB
+Progress (1): 155/474 kB
+Progress (1): 172/474 kB
+Progress (1): 188/474 kB
+Progress (1): 204/474 kB
+Progress (1): 221/474 kB
+Progress (1): 237/474 kB
+Progress (1): 253/474 kB
+Progress (1): 270/474 kB
+Progress (1): 286/474 kB
+Progress (1): 303/474 kB
+Progress (1): 319/474 kB
+Progress (1): 335/474 kB
+Progress (1): 352/474 kB
+Progress (1): 368/474 kB
+Progress (1): 385/474 kB
+Progress (1): 401/474 kB
+Progress (1): 417/474 kB
+Progress (1): 434/474 kB
+Progress (1): 450/474 kB
+Progress (1): 466/474 kB
+Progress (1): 474 kB    
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/commons-io/commons-io/2.12.0/commons-io-2.12.0.jar (474 kB at 2.5 MB/s)
+Progress (1): 7.7/124 kB
+Progress (1): 16/124 kB 
+Progress (1): 24/124 kB
+Progress (1): 40/124 kB
+Progress (2): 40/124 kB | 0/2.3 MB
+Progress (2): 40/124 kB | 0/2.3 MB
+Progress (2): 57/124 kB | 0/2.3 MB
+Progress (3): 57/124 kB | 0/2.3 MB | 3.8/58 kB
+Progress (3): 57/124 kB | 0/2.3 MB | 8.0/58 kB
+Progress (3): 73/124 kB | 0/2.3 MB | 8.0/58 kB
+Progress (3): 73/124 kB | 0/2.3 MB | 8.0/58 kB
+Progress (3): 73/124 kB | 0/2.3 MB | 12/58 kB 
+Progress (3): 90/124 kB | 0/2.3 MB | 12/58 kB
+Progress (3): 106/124 kB | 0/2.3 MB | 12/58 kB
+Progress (3): 106/124 kB | 0/2.3 MB | 16/58 kB
+Progress (3): 122/124 kB | 0/2.3 MB | 16/58 kB
+Progress (3): 122/124 kB | 0/2.3 MB | 21/58 kB
+Progress (3): 122/124 kB | 0/2.3 MB | 21/58 kB
+Progress (3): 124 kB | 0/2.3 MB | 21/58 kB    
+                                          
+Downloaded from central: https://repo.maven.apache.org/maven2/org/ow2/asm/asm/9.6/asm-9.6.jar (124 kB at 522 kB/s)
+Progress (2): 0.1/2.3 MB | 21/58 kB
+Progress (2): 0.1/2.3 MB | 21/58 kB
+Progress (2): 0.1/2.3 MB | 37/58 kB
+Progress (2): 0.1/2.3 MB | 37/58 kB
+Progress (2): 0.1/2.3 MB | 37/58 kB
+Progress (2): 0.1/2.3 MB | 53/58 kB
+Progress (2): 0.1/2.3 MB | 57/58 kB
+Progress (2): 0.1/2.3 MB | 58 kB   
+                                
+Downloaded from central: https://repo.maven.apache.org/maven2/org/codehaus/plexus/plexus-java/1.2.0/plexus-java-1.2.0.jar (58 kB at 230 kB/s)
+Progress (1): 0.1/2.3 MB
+Progress (1): 0.1/2.3 MB
+Progress (1): 0.2/2.3 MB
+Progress (1): 0.2/2.3 MB
+Progress (1): 0.2/2.3 MB
+Progress (1): 0.2/2.3 MB
+Progress (1): 0.2/2.3 MB
+Progress (1): 0.2/2.3 MB
+Progress (1): 0.3/2.3 MB
+Progress (1): 0.3/2.3 MB
+Progress (1): 0.3/2.3 MB
+Progress (1): 0.3/2.3 MB
+Progress (1): 0.3/2.3 MB
+Progress (1): 0.3/2.3 MB
+Progress (1): 0.4/2.3 MB
+Progress (1): 0.4/2.3 MB
+Progress (1): 0.4/2.3 MB
+Progress (1): 0.4/2.3 MB
+Progress (1): 0.4/2.3 MB
+Progress (1): 0.4/2.3 MB
+Progress (1): 0.5/2.3 MB
+Progress (1): 0.5/2.3 MB
+Progress (1): 0.5/2.3 MB
+Progress (1): 0.5/2.3 MB
+Progress (1): 0.5/2.3 MB
+Progress (1): 0.5/2.3 MB
+Progress (1): 0.5/2.3 MB
+Progress (1): 0.6/2.3 MB
+Progress (1): 0.6/2.3 MB
+Progress (1): 0.6/2.3 MB
+Progress (1): 0.6/2.3 MB
+Progress (1): 0.6/2.3 MB
+Progress (1): 0.6/2.3 MB
+Progress (1): 0.7/2.3 MB
+Progress (1): 0.7/2.3 MB
+Progress (1): 0.7/2.3 MB
+Progress (1): 0.7/2.3 MB
+Progress (1): 0.7/2.3 MB
+Progress (1): 0.7/2.3 MB
+Progress (1): 0.8/2.3 MB
+Progress (1): 0.8/2.3 MB
+Progress (1): 0.8/2.3 MB
+Progress (1): 0.8/2.3 MB
+Progress (1): 0.8/2.3 MB
+Progress (1): 0.8/2.3 MB
+Progress (1): 0.9/2.3 MB
+Progress (1): 0.9/2.3 MB
+Progress (1): 0.9/2.3 MB
+Progress (1): 0.9/2.3 MB
+Progress (1): 0.9/2.3 MB
+Progress (1): 0.9/2.3 MB
+Progress (1): 1.0/2.3 MB
+Progress (1): 1.0/2.3 MB
+Progress (1): 1.0/2.3 MB
+Progress (1): 1.0/2.3 MB
+Progress (1): 1.0/2.3 MB
+Progress (1): 1.0/2.3 MB
+Progress (1): 1.1/2.3 MB
+Progress (1): 1.1/2.3 MB
+Progress (1): 1.1/2.3 MB
+Progress (1): 1.1/2.3 MB
+Progress (1): 1.1/2.3 MB
+Progress (1): 1.1/2.3 MB
+Progress (1): 1.2/2.3 MB
+Progress (1): 1.2/2.3 MB
+Progress (1): 1.2/2.3 MB
+Progress (1): 1.2/2.3 MB
+Progress (1): 1.2/2.3 MB
+Progress (1): 1.2/2.3 MB
+Progress (1): 1.3/2.3 MB
+Progress (1): 1.3/2.3 MB
+Progress (1): 1.3/2.3 MB
+Progress (1): 1.3/2.3 MB
+Progress (1): 1.3/2.3 MB
+Progress (1): 1.3/2.3 MB
+Progress (1): 1.4/2.3 MB
+Progress (1): 1.4/2.3 MB
+Progress (1): 1.4/2.3 MB
+Progress (1): 1.4/2.3 MB
+Progress (1): 1.4/2.3 MB
+Progress (1): 1.4/2.3 MB
+Progress (1): 1.4/2.3 MB
+Progress (1): 1.5/2.3 MB
+Progress (1): 1.5/2.3 MB
+Progress (1): 1.5/2.3 MB
+Progress (1): 1.5/2.3 MB
+Progress (1): 1.5/2.3 MB
+Progress (1): 1.5/2.3 MB
+Progress (1): 1.6/2.3 MB
+Progress (1): 1.6/2.3 MB
+Progress (1): 1.6/2.3 MB
+Progress (1): 1.6/2.3 MB
+Progress (1): 1.6/2.3 MB
+Progress (1): 1.6/2.3 MB
+Progress (1): 1.7/2.3 MB
+Progress (1): 1.7/2.3 MB
+Progress (1): 1.7/2.3 MB
+Progress (1): 1.7/2.3 MB
+Progress (1): 1.7/2.3 MB
+Progress (1): 1.7/2.3 MB
+Progress (1): 1.8/2.3 MB
+Progress (1): 1.8/2.3 MB
+Progress (1): 1.8/2.3 MB
+Progress (1): 1.8/2.3 MB
+Progress (1): 1.8/2.3 MB
+Progress (1): 1.8/2.3 MB
+Progress (1): 1.9/2.3 MB
+Progress (1): 1.9/2.3 MB
+Progress (1): 1.9/2.3 MB
+Progress (1): 1.9/2.3 MB
+Progress (1): 1.9/2.3 MB
+Progress (1): 1.9/2.3 MB
+Progress (1): 2.0/2.3 MB
+Progress (1): 2.0/2.3 MB
+Progress (1): 2.0/2.3 MB
+Progress (1): 2.0/2.3 MB
+Progress (1): 2.0/2.3 MB
+Progress (1): 2.0/2.3 MB
+Progress (1): 2.0/2.3 MB
+Progress (1): 2.1/2.3 MB
+Progress (1): 2.1/2.3 MB
+Progress (1): 2.1/2.3 MB
+Progress (1): 2.1/2.3 MB
+Progress (1): 2.1/2.3 MB
+Progress (1): 2.1/2.3 MB
+Progress (1): 2.2/2.3 MB
+Progress (1): 2.2/2.3 MB
+Progress (1): 2.2/2.3 MB
+Progress (1): 2.2/2.3 MB
+Progress (1): 2.2/2.3 MB
+Progress (1): 2.2/2.3 MB
+Progress (1): 2.3/2.3 MB
+Progress (1): 2.3/2.3 MB
+Progress (1): 2.3/2.3 MB
+Progress (1): 2.3/2.3 MB
+Progress (1): 2.3/2.3 MB
+Progress (1): 2.3/2.3 MB
+Progress (1): 2.3 MB    
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-shared-utils/3.2.2/surefire-shared-utils-3.2.2.jar (2.3 MB at 5.9 MB/s)
+[INFO] Using auto detected provider org.apache.maven.surefire.junit4.JUnit4Provider
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-junit4/3.2.2/surefire-junit4-3.2.2.pom
+Progress (1): 844 B
+Progress (1): 2.5 kB
+Progress (1): 3.0 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-junit4/3.2.2/surefire-junit4-3.2.2.pom (3.0 kB at 49 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-providers/3.2.2/surefire-providers-3.2.2.pom
+Progress (1): 844 B
+Progress (1): 2.5 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-providers/3.2.2/surefire-providers-3.2.2.pom (2.5 kB at 44 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-junit4/3.2.2/common-junit4-3.2.2.pom
+Progress (1): 839 B
+Progress (1): 2.8 kB
+Progress (1): 3.0 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-junit4/3.2.2/common-junit4-3.2.2.pom (3.0 kB at 48 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-junit3/3.2.2/common-junit3-3.2.2.pom
+Progress (1): 862 B
+Progress (1): 2.5 kB
+Progress (1): 2.7 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-junit3/3.2.2/common-junit3-3.2.2.pom (2.7 kB at 38 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-java5/3.2.2/common-java5-3.2.2.pom
+Progress (1): 844 B
+Progress (1): 2.6 kB
+Progress (1): 2.7 kB
+                    
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-java5/3.2.2/common-java5-3.2.2.pom (2.7 kB at 45 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-junit4/3.2.2/surefire-junit4-3.2.2.jar
+Progress (1): 7.7/18 kB
+Progress (1): 7.7/18 kB
+Progress (1): 18 kB    
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/surefire-junit4/3.2.2/surefire-junit4-3.2.2.jar (18 kB at 248 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-junit4/3.2.2/common-junit4-3.2.2.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-junit3/3.2.2/common-junit3-3.2.2.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-java5/3.2.2/common-java5-3.2.2.jar
+Progress (1): 7.7/26 kB
+Progress (1): 16/26 kB 
+Progress (1): 26 kB   
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-junit4/3.2.2/common-junit4-3.2.2.jar (26 kB at 425 kB/s)
+Progress (1): 3.2/18 kB
+Progress (1): 18 kB    
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-java5/3.2.2/common-java5-3.2.2.jar (18 kB at 258 kB/s)
+Progress (1): 7.7/12 kB
+Progress (1): 12 kB    
+                   
+Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/maven/surefire/common-junit3/3.2.2/common-junit3-3.2.2.jar (12 kB at 155 kB/s)
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running com.example.demo.PathTraversalPoVTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.053 s -- in com.example.demo.PathTraversalPoVTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  13.610 s
+[INFO] Finished at: 2026-05-31T09:23:06Z
+[INFO] ------------------------------------------------------------------------
+[00m
+[92m Validation passed.[00m

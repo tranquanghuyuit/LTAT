@@ -1,0 +1,5 @@
+variant,variant_label,cases,success,failed,success_rate,llm_calls,validation_runs,input_tokens,output_tokens,reported_cost,wall_seconds
+full,Full FaultLine,1,1,0,100.0,0,1,0,0,0.0,55.777
+no-flow,No Flow,1,1,0,100.0,0,1,0,0,0.0,57.384
+no-branch,No Branch,1,1,0,100.0,0,1,0,0,0.0,56.38
+no-flow-no-branch,No Flow + No Branch,1,0,1,0.0,0,1,0,0,0.0,1026.469

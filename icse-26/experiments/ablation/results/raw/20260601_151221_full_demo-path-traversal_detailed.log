@@ -1,0 +1,11 @@
+$ C:\Users\HuyTran\AppData\Local\Programs\Python\Python311\python.exe main.py --dataset demo-java --project demo-path-traversal --model demo-replay --budget 2.0 --timeout 900 --verbose
+
+Traceback (most recent call last):
+  File "D:\UIT\Lap_Trinh_An_Toan\Đồ Án\icse-26\main.py", line 1, in <module>
+    from vuln_agent.core.engine import AgentEngine
+  File "D:\UIT\Lap_Trinh_An_Toan\Đồ Án\icse-26\vuln_agent\core\engine.py", line 1, in <module>
+    from vuln_agent.helpers import *
+  File "D:\UIT\Lap_Trinh_An_Toan\Đồ Án\icse-26\vuln_agent\helpers.py", line 141
+    trunc_text = f"(First {len(text[:-max_length].split('\n'))} lines truncated)...\n" + trunc_text
+                                                                                       ^
+SyntaxError: f-string expression part cannot include a backslash

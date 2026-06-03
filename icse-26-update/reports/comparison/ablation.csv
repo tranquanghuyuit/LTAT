@@ -1,0 +1,9 @@
+variant,method,runs,success,success_rate,avg_llm_calls,avg_runtime
+Full,FaultLine gốc,2,1,50.0%,70.5,994.7s
+Full,FaultLine Update,2,1,50.0%,75.0,1426.4s
+No Flow,FaultLine gốc,1,0,0.0%,1.0,16.8s
+No Flow,FaultLine Update,0,0,-,-,-
+No Branch,FaultLine gốc,1,0,0.0%,8.0,177.4s
+No Branch,FaultLine Update,0,0,-,-,-
+No Flow + No Branch,FaultLine gốc,0,0,-,-,-
+No Flow + No Branch,FaultLine Update,0,0,-,-,-

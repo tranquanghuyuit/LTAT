@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="326" viewBox="0 0 760 326">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="24" y="36" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#1f2933">Success by Variant</text>
+<text x="24" y="96" font-family="Arial, sans-serif" font-size="15" fill="#25313f">Full FaultLine</text>
+<rect x="180" y="74" width="450" height="30" fill="#eef2f7" rx="4"/>
+<rect x="180" y="74" width="450.00" height="30" fill="#2E7D32" rx="4"/>
+<text x="640.00" y="95" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#1f2933">1</text>
+<text x="24" y="150" font-family="Arial, sans-serif" font-size="15" fill="#25313f">No Flow</text>
+<rect x="180" y="128" width="450" height="30" fill="#eef2f7" rx="4"/>
+<rect x="180" y="128" width="450.00" height="30" fill="#1565C0" rx="4"/>
+<text x="640.00" y="149" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#1f2933">1</text>
+<text x="24" y="204" font-family="Arial, sans-serif" font-size="15" fill="#25313f">No Branch</text>
+<rect x="180" y="182" width="450" height="30" fill="#eef2f7" rx="4"/>
+<rect x="180" y="182" width="450.00" height="30" fill="#EF6C00" rx="4"/>
+<text x="640.00" y="203" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#1f2933">1</text>
+<text x="24" y="258" font-family="Arial, sans-serif" font-size="15" fill="#25313f">No Flow + No Branch</text>
+<rect x="180" y="236" width="450" height="30" fill="#eef2f7" rx="4"/>
+<rect x="180" y="236" width="0.00" height="30" fill="#6A1B9A" rx="4"/>
+<text x="190.00" y="257" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#1f2933">0</text>
+</svg>

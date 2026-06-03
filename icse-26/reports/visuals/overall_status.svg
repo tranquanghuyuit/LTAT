@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="362" viewBox="0 0 920 362">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="24" y="34" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#1f2933">Overall Status</text>
+<text x="24" y="85" font-family="Arial, sans-serif" font-size="14" fill="#25313f">Correct</text>
+<rect x="250" y="64" width="570" height="30" fill="#eef2f7" rx="4"/>
+<rect x="250" y="64" width="14" height="30" fill="#2E7D32" rx="4"/>
+<text x="274" y="85" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#1f2933">2</text>
+<text x="24" y="129" font-family="Arial, sans-serif" font-size="14" fill="#25313f">Incorrect</text>
+<rect x="250" y="108" width="570" height="30" fill="#eef2f7" rx="4"/>
+<rect x="250" y="108" width="570" height="30" fill="#C62828" rx="4"/>
+<text x="830" y="129" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#1f2933">78</text>
+<text x="24" y="173" font-family="Arial, sans-serif" font-size="14" fill="#25313f">recreate_failed</text>
+<rect x="250" y="152" width="570" height="30" fill="#eef2f7" rx="4"/>
+<rect x="250" y="152" width="14" height="30" fill="#6A1B9A" rx="4"/>
+<text x="274" y="173" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#1f2933">2</text>
+<text x="24" y="217" font-family="Arial, sans-serif" font-size="14" fill="#25313f">evaluate_failed</text>
+<rect x="250" y="196" width="570" height="30" fill="#eef2f7" rx="4"/>
+<rect x="250" y="196" width="14" height="30" fill="#EF6C00" rx="4"/>
+<text x="274" y="217" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#1f2933">2</text>
+<text x="24" y="261" font-family="Arial, sans-serif" font-size="14" fill="#25313f">timeout</text>
+<rect x="250" y="240" width="570" height="30" fill="#eef2f7" rx="4"/>
+<rect x="250" y="240" width="73" height="30" fill="#AD1457" rx="4"/>
+<text x="333" y="261" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#1f2933">10</text>
+<text x="24" y="305" font-family="Arial, sans-serif" font-size="14" fill="#25313f">infra_failed</text>
+<rect x="250" y="284" width="570" height="30" fill="#eef2f7" rx="4"/>
+<rect x="250" y="284" width="109" height="30" fill="#1565C0" rx="4"/>
+<text x="369" y="305" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#1f2933">15</text>
+</svg>

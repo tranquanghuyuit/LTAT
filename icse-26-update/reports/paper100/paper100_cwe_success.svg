@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="714" viewBox="0 0 900 714">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="24" y="34" font-family="Arial, sans-serif" font-size="22" font-weight="700" fill="#1f2933">Paper-100 Success by CWE</text>
+<text x="24" y="91" font-family="Arial, sans-serif" font-size="14" fill="#25313f">CWE-177</text>
+<rect x="150" y="70" width="11.91" height="28" fill="#dbe5ee" rx="4"/>
+<rect x="150" y="70" width="0.00" height="28" fill="#2E7D32" rx="4"/>
+<text x="173.91" y="90" font-family="Arial, sans-serif" font-size="14" fill="#1f2933">0/1 (0.0%)</text>
+<text x="24" y="139" font-family="Arial, sans-serif" font-size="14" fill="#25313f">CWE-20</text>
+<rect x="150" y="118" width="11.91" height="28" fill="#dbe5ee" rx="4"/>
+<rect x="150" y="118" width="0.00" height="28" fill="#2E7D32" rx="4"/>
+<text x="173.91" y="138" font-family="Arial, sans-serif" font-size="14" fill="#1f2933">0/1 (0.0%)</text>
+<text x="24" y="187" font-family="Arial, sans-serif" font-size="14" fill="#25313f">CWE-200</text>
+<rect x="150" y="166" width="11.91" height="28" fill="#dbe5ee" rx="4"/>
+<rect x="150" y="166" width="0.00" height="28" fill="#2E7D32" rx="4"/>
+<text x="173.91" y="186" font-family="Arial, sans-serif" font-size="14" fill="#1f2933">0/1 (0.0%)</text>
+<text x="24" y="235" font-family="Arial, sans-serif" font-size="14" fill="#25313f">CWE-22</text>
+<rect x="150" y="214" width="560.00" height="28" fill="#dbe5ee" rx="4"/>
+<rect x="150" y="214" width="23.83" height="28" fill="#2E7D32" rx="4"/>
+<text x="722.00" y="234" font-family="Arial, sans-serif" font-size="14" fill="#1f2933">2/47 (4.3%)</text>
+<text x="24" y="283" font-family="Arial, sans-serif" font-size="14" fill="#25313f">CWE-444</text>
+<rect x="150" y="262" width="11.91" height="28" fill="#dbe5ee" rx="4"/>
+<rect x="150" y="262" width="0.00" height="28" fill="#2E7D32" rx="4"/>
+<text x="173.91" y="282" font-family="Arial, sans-serif" font-size="14" fill="#1f2933">0/1 (0.0%)</text>
+<text x="24" y="331" font-family="Arial, sans-serif" font-size="14" fill="#25313f">CWE-502</text>
+<rect x="150" y="310" width="11.91" height="28" fill="#dbe5ee" rx="4"/>
+<rect x="150" y="310" width="0.00" height="28" fill="#2E7D32" rx="4"/>
+<text x="173.91" y="330" font-family="Arial, sans-serif" font-size="14" fill="#1f2933">0/1 (0.0%)</text>
+<text x="24" y="379" font-family="Arial, sans-serif" font-size="14" fill="#25313f">CWE-552</text>
+<rect x="150" y="358" width="11.91" height="28" fill="#dbe5ee" rx="4"/>
+<rect x="150" y="358" width="0.00" height="28" fill="#2E7D32" rx="4"/>
+<text x="173.91" y="378" font-family="Arial, sans-serif" font-size="14" fill="#1f2933">0/1 (0.0%)</text>
+<text x="24" y="427" font-family="Arial, sans-serif" font-size="14" fill="#25313f">CWE-78</text>
+<rect x="150" y="406" width="131.06" height="28" fill="#dbe5ee" rx="4"/>
+<rect x="150" y="406" width="0.00" height="28" fill="#2E7D32" rx="4"/>
+<text x="293.06" y="426" font-family="Arial, sans-serif" font-size="14" fill="#1f2933">0/11 (0.0%)</text>
+<text x="24" y="475" font-family="Arial, sans-serif" font-size="14" fill="#25313f">CWE-79</text>
+<rect x="150" y="454" width="214.47" height="28" fill="#dbe5ee" rx="4"/>
+<rect x="150" y="454" width="0.00" height="28" fill="#2E7D32" rx="4"/>
+<text x="376.47" y="474" font-family="Arial, sans-serif" font-size="14" fill="#1f2933">0/18 (0.0%)</text>
+<text x="24" y="523" font-family="Arial, sans-serif" font-size="14" fill="#25313f">CWE-83</text>
+<rect x="150" y="502" width="11.91" height="28" fill="#dbe5ee" rx="4"/>
+<rect x="150" y="502" width="0.00" height="28" fill="#2E7D32" rx="4"/>
+<text x="173.91" y="522" font-family="Arial, sans-serif" font-size="14" fill="#1f2933">0/1 (0.0%)</text>
+<text x="24" y="571" font-family="Arial, sans-serif" font-size="14" fill="#25313f">CWE-86</text>
+<rect x="150" y="550" width="11.91" height="28" fill="#dbe5ee" rx="4"/>
+<rect x="150" y="550" width="0.00" height="28" fill="#2E7D32" rx="4"/>
+<text x="173.91" y="570" font-family="Arial, sans-serif" font-size="14" fill="#1f2933">0/1 (0.0%)</text>
+<text x="24" y="619" font-family="Arial, sans-serif" font-size="14" fill="#25313f">CWE-917</text>
+<rect x="150" y="598" width="23.83" height="28" fill="#dbe5ee" rx="4"/>
+<rect x="150" y="598" width="0.00" height="28" fill="#2E7D32" rx="4"/>
+<text x="185.83" y="618" font-family="Arial, sans-serif" font-size="14" fill="#1f2933">0/2 (0.0%)</text>
+<text x="24" y="667" font-family="Arial, sans-serif" font-size="14" fill="#25313f">CWE-94</text>
+<rect x="150" y="646" width="297.87" height="28" fill="#dbe5ee" rx="4"/>
+<rect x="150" y="646" width="0.00" height="28" fill="#2E7D32" rx="4"/>
+<text x="459.87" y="666" font-family="Arial, sans-serif" font-size="14" fill="#1f2933">0/25 (0.0%)</text>
+</svg>
